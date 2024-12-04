@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "avelwinter",
+	"version": "${version}",
+	"name": "Avel Winter",
+	"description": "Часть Афериума, что покрыто снегом и льдём...",
+	"authors": [
+		"Siniy SAS, Donata Grey, cHes, Филя, Варя"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/avelwinter/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.sas.avelwinter.AvelWinter"
+		],
+		"client": [
+			"net.sas.avelwinter.AvelWinterClient"
+		],
+		"fabric-datagen": [
+			"net.sas.avelwinter.AvelWinterDataGenerator"
+		]
+	},
+	"mixins": [
+		"avelwinter.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.16.9",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
