@@ -1,0 +1,24 @@
+{
+  "variants": {
+    "snowy=false": [
+      {
+        "model": "avelwinter:block/grass_block_maplebiom"
+      },
+      {
+        "model": "avelwinter:block/grass_block_maplebiom",
+        "y": 90
+      },
+      {
+        "model": "avelwinter:block/grass_block_maplebiom",
+        "y": 180
+      },
+      {
+        "model": "avelwinter:block/grass_block_maplebiom",
+        "y": 270
+      }
+    ],
+    "snowy=true": {
+      "model": "minecraft:block/grass_block_snow"
+    }
+  }
+}

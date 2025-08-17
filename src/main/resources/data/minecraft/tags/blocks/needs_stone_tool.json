@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "avelwinter:cold_iron_ore",
+    "avelwinter:cold_golden_ore",
+    "avelwinter:cold_copper_ore",
+    "avelwinter:cold_lappis_ore"
+  ]
+}

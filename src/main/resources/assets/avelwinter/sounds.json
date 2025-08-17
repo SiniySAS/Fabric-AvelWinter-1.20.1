@@ -1,0 +1,33 @@
+{
+  "chaos_control_cooldown": {
+    "subtitle": "sounds.avelwinter.chaos_control_cooldown",
+    "sounds": [
+      "avelwinter:chaos_control_cooldown"
+    ]
+  },
+  "bluewolf_atack": {
+    "subtitle": "sounds.avelwinter.bluewolf_atack",
+    "sounds": [
+      "avelwinter:bluewolf_atack"
+    ]
+  },
+  "bluewolf_close": {
+    "subtitle": "sounds.avelwinter.bluewolf_close",
+    "sounds": [
+      "avelwinter:bluewolf_close"
+    ]
+  },
+  "bluewolf_get_damage": {
+    "subtitle": "sounds.avelwinter.bluewolf_get_damage",
+    "sounds": [
+      "avelwinter:bluewolf_get_damage"
+    ]
+  },
+  "bluewolf_walk": {
+    "subtitle": "sounds.avelwinter.bluewolf_walk",
+    "sounds": [
+      "avelwinter:bluewolf_walk"
+    ]
+  }
+
+}

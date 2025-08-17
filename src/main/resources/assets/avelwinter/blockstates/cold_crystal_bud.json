@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "avelwinter:block/cold_crystal_bud",
+      "x": 180
+    },
+    "facing=east": {
+      "model": "avelwinter:block/cold_crystal_bud",
+      "x": 90,
+      "y": 90
+    },
+    "facing=north": {
+      "model": "avelwinter:block/cold_crystal_bud",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "avelwinter:block/cold_crystal_bud",
+      "x": 90,
+      "y": 180
+    },
+    "facing=up": {
+      "model": "avelwinter:block/cold_crystal_bud"
+    },
+    "facing=west": {
+      "model": "avelwinter:block/cold_crystal_bud",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

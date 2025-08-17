@@ -1,0 +1,122 @@
+package net.sas.avelwinter.block;
+
+import net.fabricmc.fabric.api.item.v1.FabricItemSettings;
+import net.fabricmc.fabric.api.object.builder.v1.block.FabricBlockSettings;
+import net.minecraft.block.*;
+import net.minecraft.block.enums.Instrument;
+import net.minecraft.block.piston.PistonBehavior;
+import net.minecraft.item.BlockItem;
+import net.minecraft.item.Item;
+import net.minecraft.registry.Registries;
+import net.minecraft.registry.Registry;
+import net.minecraft.sound.BlockSoundGroup;
+import net.minecraft.util.Identifier;
+import net.minecraft.util.math.intprovider.UniformIntProvider;
+import net.sas.avelwinter.AvelWinter;
+import net.sas.avelwinter.item.custom.Icicle;
+import net.sas.avelwinter.item.custom.Snow_Vines;
+import net.sas.avelwinter.item.custom.Snow_Vines_Plant;
+
+
+public class ModBlocks {
+
+
+
+    public static final Block ICICLE = registerBlock("icicle",
+            new Icicle(AbstractBlock.Settings.copy(Blocks.POINTED_DRIPSTONE).instrument(Instrument.BASEDRUM)
+                    .nonOpaque()
+                    .sounds(BlockSoundGroup.GLASS)
+                    .ticksRandomly()
+                    .strength(1.5F, 3.0F)
+                    .dynamicBounds()
+                    .offset(AbstractBlock.OffsetType.XZ)
+                    .pistonBehavior(PistonBehavior.DESTROY)
+                    .solidBlock(Blocks::never)));
+
+
+
+    public static final Block REDMAPLE_FLOWER = registerBlock("redmaple_flower",
+            new FlowerbedBlock(FabricBlockSettings.copyOf(Blocks.ALLIUM)));
+    public static final Block REDMAPLE_PETALS = registerBlock("redmaple_petals",
+            new FlowerbedBlock(FabricBlockSettings.copyOf(Blocks.PINK_PETALS)));
+    public static final Block REDMAPLE_GRASS = registerBlock("redmaple_grass",
+            new FernBlock(FabricBlockSettings.copyOf(Blocks.GRASS)));
+    public static final Block REDMAPLE_PLANKS_TWO = registerBlock("redmaple_planks_two",
+            new Block(FabricBlockSettings.copyOf(Blocks.OAK_PLANKS)));
+    public static final Block REDMAPLE_PLANKS = registerBlock("redmaple_planks",
+            new Block(FabricBlockSettings.copyOf(Blocks.OAK_PLANKS)));
+    public static final Block HEWN_REDMAPLE_LOG = registerBlock("hewn_redmaple_log",
+            new PillarBlock(FabricBlockSettings.copyOf(Blocks.STRIPPED_OAK_LOG)));
+    public static final Block REDMAPLE_LOG = registerBlock("redmaple_log",
+            new PillarBlock(FabricBlockSettings.copyOf(Blocks.OAK_LOG)));
+    public static final Block REDMAPLE_LISTVA = registerBlock("redmaple_listva",
+            new LeavesBlock(FabricBlockSettings.copyOf(Blocks.OAK_LEAVES)));
+    public static final Block GRASS_BLOCK_BOT_MAPLEBIOM = registerBlock("grass_block_bot_maplebiom",
+            new Block(FabricBlockSettings.copyOf(Blocks.DIRT)));
+    public static final Block GRASS_BLOCK_MAPLEBIOM = registerBlock("grass_block_maplebiom",
+            new GrassBlock(FabricBlockSettings.copyOf(Blocks.GRASS_BLOCK)));
+    public static final Block WILDHAZEL_LOG = registerBlock("wildhazel_log",
+            new PillarBlock(FabricBlockSettings.copyOf(Blocks.OAK_LOG)));
+    public static final Block WILDHAZEL_PLANKS = registerBlock("wildhazel_planks",
+            new Block(FabricBlockSettings.copyOf(Blocks.OAK_PLANKS)));
+    public static final Block WILDHAZEL_LISTVA = registerBlock("wildhazel_listva",
+            new LeavesBlock(FabricBlockSettings.copyOf(Blocks.OAK_LEAVES)));
+    public static final Block HEWN_WILDHAZEL_LOG = registerBlock("hewn_wildhazel_log",
+            new PillarBlock(FabricBlockSettings.copyOf(Blocks.STRIPPED_OAK_LOG)));
+    public static final Block IVA_VINE = registerBlock("iva_vine",
+            new VineBlock(FabricBlockSettings.copyOf(Blocks.VINE)));
+    public static final Block IVA_LOG = registerBlock("iva_log",
+            new PillarBlock(FabricBlockSettings.copyOf(Blocks.ACACIA_LOG).strength(4f)));
+    public static final Block IVA_WOOD = registerBlock("iva_wood",
+            new PillarBlock(FabricBlockSettings.copyOf(Blocks.ACACIA_WOOD).strength(4f)));
+    public static final Block IVA_LEAVES = registerBlock("iva_leaves",
+            new LeavesBlock(FabricBlockSettings.copyOf(Blocks.ACACIA_LEAVES).strength(4f).nonOpaque()));
+    public static final Block SNOW_VINES_PLANT = registerBlock("snow_vines_plant",
+            new Snow_Vines_Plant(AbstractBlock.Settings.copy(Blocks.WEEPING_VINES_PLANT).luminance(state -> 7)));
+    public static final Block SNOW_VINES = registerBlock("snow_vines",
+            new Snow_Vines(AbstractBlock.Settings.copy(Blocks.WEEPING_VINES).luminance(state -> 7)));
+    public static final Block SNOW_GRASS = registerBlock("snow_grass",
+            new FernBlock(FabricBlockSettings.copyOf(Blocks.GRASS).luminance(state -> 7)));
+    public static final Block COLD_CRYSTAL_BUD = registerBlock("cold_crystal_bud",
+            new AmethystClusterBlock(7,3,FabricBlockSettings.copyOf(Blocks.AMETHYST_CLUSTER)));
+    public static final Block COLD_CRYSTAL_BLOCK = registerBlock("cold_crystal_block",
+            new Block(FabricBlockSettings.copyOf(Blocks.AMETHYST_BLOCK).strength(1.5F).sounds(BlockSoundGroup.AMETHYST_BLOCK).requiresTool()));
+    public static final Block COLD_STONE = registerBlock("cold_stone",
+            new Block(FabricBlockSettings.copyOf(Blocks.STONE)));
+    public static final Block COLD_DIAMOND_ORE = registerBlock("cold_diamond_ore",
+            new ExperienceDroppingBlock(FabricBlockSettings.copyOf(Blocks.DIAMOND_ORE).requiresTool().strength(3.0F, 3.0F),
+                    UniformIntProvider.create(3, 7)));
+    public static final Block COLD_IRON_ORE = registerBlock("cold_iron_ore",
+            new Block(FabricBlockSettings.copyOf(Blocks.IRON_ORE).requiresTool()));
+    public static final Block COLD_GOLDEN_ORE = registerBlock("cold_golden_ore",
+            new Block(FabricBlockSettings.copyOf(Blocks.GOLD_ORE).requiresTool()));
+    public static final Block COLD_COPPER_ORE = registerBlock("cold_copper_ore",
+            new Block(FabricBlockSettings.copyOf(Blocks.COPPER_ORE).requiresTool()));
+    public static final Block COLD_EMERALD_ORE = registerBlock("cold_emerald_ore",
+            new ExperienceDroppingBlock(FabricBlockSettings.copyOf(Blocks.EMERALD_ORE).requiresTool().strength(3.0F, 3.0F),
+                    UniformIntProvider.create(3, 7)));
+    public static final Block COLD_LAPPIS_ORE = registerBlock("cold_lappis_ore",
+            new ExperienceDroppingBlock(FabricBlockSettings.copyOf(Blocks.LAPIS_ORE).requiresTool().strength(3.0F, 3.0F),
+                    UniformIntProvider.create(2, 5)));
+    public static final Block COLD_REDSTONE_ORE = registerBlock("cold_redstone_ore",
+            new ExperienceDroppingBlock(FabricBlockSettings.copyOf(Blocks.STONE).requiresTool().strength(3.0F, 3.0F),
+                    UniformIntProvider.create(2, 5)));
+    public static final Block COLD_COAL_ORE = registerBlock("cold_coal_ore",
+            new ExperienceDroppingBlock(FabricBlockSettings.copyOf(Blocks.COAL_ORE).requiresTool().strength(3.0F, 3.0F),
+                    UniformIntProvider.create(0, 2)));
+
+
+    private static Block registerBlock(String name, Block block) {
+        registerBlockItem(name, block);
+        return Registry.register(Registries.BLOCK, new Identifier(AvelWinter.MOD_ID, name), block);
+    }
+
+    private static Item registerBlockItem(String name, Block block) {
+        return Registry.register(Registries.ITEM, new Identifier(AvelWinter.MOD_ID, name),
+                new BlockItem(block, new FabricItemSettings()));
+    }
+
+    public static void registerModBlock() {
+        AvelWinter.LOGGER.info("Registering ModBlocks for " + AvelWinter.MOD_ID);
+    }
+}

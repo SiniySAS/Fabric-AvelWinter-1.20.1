@@ -1,0 +1,10 @@
+package net.sas.avelwinter.entity.client;
+
+import net.minecraft.client.render.entity.model.EntityModelLayer;
+import net.minecraft.util.Identifier;
+import net.sas.avelwinter.AvelWinter;
+
+public class ModModelLayers {
+    public static final EntityModelLayer BLUEWOLF =
+            new EntityModelLayer(new Identifier(AvelWinter.MOD_ID,"bluewolf"), "main");
+}

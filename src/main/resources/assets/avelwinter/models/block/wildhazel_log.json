@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "avelwinter:block/wildhazel_log_top",
+    "side": "avelwinter:block/wildhazel_log"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "avelwinter:iva_log",
+    "avelwinter:iva_wood",
+    "avelwinter:wildhazel_log",
+    "avelwinter:wildhazel_planks",
+    "avelwinter:hewn_wildhazel_log"
+  ]
+}

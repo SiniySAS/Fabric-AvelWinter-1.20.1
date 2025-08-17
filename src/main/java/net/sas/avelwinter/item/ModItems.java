@@ -1,0 +1,38 @@
+package net.sas.avelwinter.item;
+
+import net.fabricmc.fabric.api.datagen.v1.FabricDataGenerator;
+import net.fabricmc.fabric.api.item.v1.FabricItemSettings;
+import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroupEntries;
+import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
+import net.fabricmc.fabric.api.object.builder.v1.block.FabricBlockSettings;
+import net.minecraft.item.Item;
+import net.minecraft.item.ItemGroups;
+import net.minecraft.registry.Registries;
+import net.minecraft.registry.Registry;
+import net.minecraft.util.Identifier;
+import net.sas.avelwinter.AvelWinter;
+import net.sas.avelwinter.item.custom.ChaosEmeraldItem;
+
+public class ModItems {
+    //Тут добавлять другие прелметы...
+    public static final Item CHAOSEMERALD = registerItem("chaosemerald",
+            new ChaosEmeraldItem(new FabricItemSettings()));
+    public static final Item COLD_CRYSTAL_SHARD = registerItem("cold_crystal_shard",
+            new Item(new FabricItemSettings()));
+
+    private static void addItemsToIngredientItemGroup(FabricItemGroupEntries entries) {
+        entries.add(CHAOSEMERALD);
+        entries.add(COLD_CRYSTAL_SHARD);
+        //Тут добавлять другие прелметы...
+    }
+
+    private static Item registerItem(String name, Item item) {
+        return Registry.register(Registries.ITEM, new Identifier(AvelWinter.MOD_ID, name), item);
+    }
+
+    public static void registerModItems() {
+        AvelWinter.LOGGER.info("Registring Mod Items For" + AvelWinter.MOD_ID);
+
+        ItemGroupEvents.modifyEntriesEvent(ItemGroups.INGREDIENTS).register(ModItems::addItemsToIngredientItemGroup);
+    }
+}

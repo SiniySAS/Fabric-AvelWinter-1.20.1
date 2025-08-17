@@ -1,0 +1,76 @@
+package net.sas.avelwinter.item;
+
+import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroup;
+import net.minecraft.item.ItemGroup;
+import net.minecraft.item.ItemStack;
+import net.minecraft.registry.Registries;
+import net.minecraft.registry.Registry;
+import net.minecraft.text.Text;
+import net.minecraft.util.Identifier;
+import net.sas.avelwinter.AvelWinter;
+import net.sas.avelwinter.block.ModBlocks;
+
+public class ModItemGroups {
+    public static final ItemGroup TEST = Registry.register(Registries.ITEM_GROUP, new Identifier(AvelWinter.MOD_ID, "test"),
+            FabricItemGroup.builder().displayName(Text.translatable("itemgroup.test"))
+                    .icon(() -> new ItemStack(ModItems.COLD_CRYSTAL_SHARD)).entries((displayContext, entries) -> {
+
+
+
+                        entries.add(ModItems.CHAOSEMERALD);
+                        entries.add(ModItems.COLD_CRYSTAL_SHARD);
+
+                        entries.add(ModBlocks.COLD_DIAMOND_ORE);
+                        entries.add(ModBlocks.COLD_IRON_ORE);
+                        entries.add(ModBlocks.COLD_GOLDEN_ORE);
+                        entries.add(ModBlocks.COLD_COPPER_ORE);
+                        entries.add(ModBlocks.COLD_EMERALD_ORE);
+                        entries.add(ModBlocks.COLD_LAPPIS_ORE);
+                        entries.add(ModBlocks.COLD_REDSTONE_ORE);
+                        entries.add(ModBlocks.COLD_STONE);
+                        entries.add(ModBlocks.COLD_COAL_ORE);
+                        entries.add(ModBlocks.COLD_CRYSTAL_BLOCK);
+                        entries.add(ModBlocks.COLD_CRYSTAL_BUD);
+                        entries.add(ModBlocks.SNOW_GRASS);
+                        entries.add(ModBlocks.SNOW_VINES);
+                        entries.add(ModBlocks.ICICLE);
+                        entries.add(ModBlocks.IVA_LOG);
+                        entries.add(ModBlocks.IVA_WOOD);
+                        entries.add(ModBlocks.IVA_LEAVES);
+                        entries.add(ModBlocks.IVA_VINE);
+
+
+
+
+
+                    }).build());
+
+    public static final ItemGroup WOOD = Registry.register(Registries.ITEM_GROUP, new Identifier(AvelWinter.MOD_ID, "wood"),
+            FabricItemGroup.builder().displayName(Text.translatable("itemgroup.wood"))
+                    .icon(() -> new ItemStack(ModBlocks.WILDHAZEL_PLANKS)).entries((displayContext, entries) -> {
+
+                        entries.add(ModBlocks.WILDHAZEL_LOG);
+                        entries.add(ModBlocks.WILDHAZEL_PLANKS);
+                        entries.add(ModBlocks.WILDHAZEL_LISTVA);
+                        entries.add(ModBlocks.HEWN_WILDHAZEL_LOG);
+                        entries.add(ModBlocks.GRASS_BLOCK_MAPLEBIOM);
+                        entries.add(ModBlocks.GRASS_BLOCK_BOT_MAPLEBIOM);
+                        entries.add(ModBlocks.REDMAPLE_LISTVA);
+                        entries.add(ModBlocks.REDMAPLE_LOG);
+                        entries.add(ModBlocks.HEWN_REDMAPLE_LOG);
+                        entries.add(ModBlocks.REDMAPLE_PLANKS);
+                        entries.add(ModBlocks.REDMAPLE_PLANKS_TWO);
+                        entries.add(ModBlocks.REDMAPLE_GRASS);
+                        entries.add(ModBlocks.REDMAPLE_PETALS);
+                        entries.add(ModBlocks.REDMAPLE_FLOWER);
+
+                    }).build());
+
+    public static void registerItemGroups() {
+        AvelWinter.LOGGER.info("Register Item Groups for" + AvelWinter.MOD_ID);
+    }
+
+
+
+}
+

@@ -1,0 +1,6 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "avelwinter:block/cold_crystal_bud"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "avelwinter:block/grass_block_bot_maplebiom"
+      },
+      {
+        "model": "avelwinter:block/grass_block_bot_maplebiom",
+        "y": 90
+      },
+      {
+        "model": "avelwinter:block/grass_block_bot_maplebiom",
+        "y": 180
+      },
+      {
+        "model": "avelwinter:block/grass_block_bot_maplebiom",
+        "y": 270
+      }
+    ]
+  }
+}

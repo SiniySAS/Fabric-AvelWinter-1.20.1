@@ -1,0 +1,6 @@
+{
+  "parent": "avelwinter:block/icicle",
+  "textures": {
+    "cross": "avelwinter:block/icicle_down_middle"
+  }
+}

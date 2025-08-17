@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "avelwinter:cold_diamond_ore",
+    "avelwinter:cold_iron_ore",
+    "avelwinter:cold_golden_ore",
+    "avelwinter:cold_copper_ore",
+    "avelwinter:cold_emerald_ore",
+    "avelwinter:cold_lappis_ore",
+    "avelwinter:cold_redstone_ore",
+    "avelwinter:cold_stone",
+    "avelwinter:cold_coal_ore",
+    "avelwinter:cold_crystal_block",
+    "avelwinter:cold_crystal_bud"
+  ]
+}

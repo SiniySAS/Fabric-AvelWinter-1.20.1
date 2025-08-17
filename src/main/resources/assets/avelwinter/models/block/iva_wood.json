@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "avelwinter:block/iva_log",
+    "side": "avelwinter:block/iva_log"
+  }
+}

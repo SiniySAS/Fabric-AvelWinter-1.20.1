@@ -1,0 +1,17 @@
+package net.sas.avelwinter.entity;
+
+import net.fabricmc.fabric.api.object.builder.v1.entity.FabricEntityTypeBuilder;
+import net.minecraft.entity.EntityDimensions;
+import net.minecraft.entity.EntityType;
+import net.minecraft.entity.SpawnGroup;
+import net.minecraft.registry.Registries;
+import net.minecraft.registry.Registry;
+import net.minecraft.util.Identifier;
+import net.sas.avelwinter.AvelWinter;
+import net.sas.avelwinter.entity.custom.BlueWolfEntity;
+
+public class ModEntities {
+    public static final EntityType<BlueWolfEntity> BLUEWOLF = Registry.register(Registries.ENTITY_TYPE,
+            new Identifier(AvelWinter.MOD_ID, "bluewolf"),
+            FabricEntityTypeBuilder.create(SpawnGroup.CREATURE, BlueWolfEntity::new).dimensions(EntityDimensions.fixed(3f,2f)).build());
+}
