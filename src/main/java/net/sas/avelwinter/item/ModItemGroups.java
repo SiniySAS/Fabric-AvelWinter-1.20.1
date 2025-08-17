@@ -63,6 +63,7 @@ public class ModItemGroups {
                         entries.add(ModBlocks.REDMAPLE_GRASS);
                         entries.add(ModBlocks.REDMAPLE_PETALS);
                         entries.add(ModBlocks.REDMAPLE_FLOWER);
+                        entries.add(ModBlocks.REDMAPLE_FLOWER_LONG);
 
                     }).build());
 

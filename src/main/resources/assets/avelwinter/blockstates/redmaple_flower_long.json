@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=lower": {
+      "model": "avelwinter:block/redmaple_flower_bot"
+    },
+    "half=upper": {
+      "model": "avelwinter:block/redmaple_flower_top"
+    }
+  }
+}

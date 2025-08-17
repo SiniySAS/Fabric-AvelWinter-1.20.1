@@ -5,6 +5,8 @@ import net.fabricmc.fabric.api.object.builder.v1.block.FabricBlockSettings;
 import net.minecraft.block.*;
 import net.minecraft.block.enums.Instrument;
 import net.minecraft.block.piston.PistonBehavior;
+import net.minecraft.entity.effect.StatusEffect;
+import net.minecraft.entity.effect.StatusEffects;
 import net.minecraft.item.BlockItem;
 import net.minecraft.item.Item;
 import net.minecraft.registry.Registries;
@@ -34,9 +36,12 @@ public class ModBlocks {
                     .solidBlock(Blocks::never)));
 
 
-
+    public static final Block REDMAPLE_FLOWER_LONG = registerBlock("redmaple_flower_long",
+            new TallFlowerBlock(FabricBlockSettings.copyOf(Blocks.LILAC)));
     public static final Block REDMAPLE_FLOWER = registerBlock("redmaple_flower",
-            new FlowerbedBlock(FabricBlockSettings.copyOf(Blocks.ALLIUM)));
+            new FlowerBlock(StatusEffects.HEALTH_BOOST, 10, FabricBlockSettings.copyOf(Blocks.ALLIUM)));
+    public static final Block POTTED_REDMAPLE_FLOWER = registerBlock("potted_redmaple_flower",
+            new FlowerPotBlock(REDMAPLE_FLOWER, FabricBlockSettings.copyOf(Blocks.POTTED_ALLIUM).nonOpaque()));
     public static final Block REDMAPLE_PETALS = registerBlock("redmaple_petals",
             new FlowerbedBlock(FabricBlockSettings.copyOf(Blocks.PINK_PETALS)));
     public static final Block REDMAPLE_GRASS = registerBlock("redmaple_grass",

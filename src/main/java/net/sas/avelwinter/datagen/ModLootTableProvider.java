@@ -13,5 +13,7 @@ public class ModLootTableProvider extends FabricBlockLootTableProvider {
     @Override
     public void generate() {
         addDrop(ModBlocks.REDMAPLE_FLOWER);
+        addPottedPlantDrops(ModBlocks.POTTED_REDMAPLE_FLOWER);
+        addDrop(ModBlocks.REDMAPLE_FLOWER_LONG, ModBlocks.REDMAPLE_FLOWER);
     }
 }
