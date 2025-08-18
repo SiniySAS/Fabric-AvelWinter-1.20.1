@@ -15,6 +15,7 @@ import net.minecraft.sound.BlockSoundGroup;
 import net.minecraft.util.Identifier;
 import net.minecraft.util.math.intprovider.UniformIntProvider;
 import net.sas.avelwinter.AvelWinter;
+import net.sas.avelwinter.block.custom.Grass_Block_Maplebiom;
 import net.sas.avelwinter.item.custom.Icicle;
 import net.sas.avelwinter.item.custom.Snow_Vines;
 import net.sas.avelwinter.item.custom.Snow_Vines_Plant;
@@ -76,7 +77,7 @@ public class ModBlocks {
     public static final Block GRASS_BLOCK_BOT_MAPLEBIOM = registerBlock("grass_block_bot_maplebiom",
             new Block(FabricBlockSettings.copyOf(Blocks.DIRT)));
     public static final Block GRASS_BLOCK_MAPLEBIOM = registerBlock("grass_block_maplebiom",
-            new GrassBlock(FabricBlockSettings.copyOf(Blocks.GRASS_BLOCK)));
+            new Grass_Block_Maplebiom(FabricBlockSettings.copyOf(Blocks.GRASS_BLOCK)));
     public static final Block WILDHAZEL_LOG = registerBlock("wildhazel_log",
             new PillarBlock(FabricBlockSettings.copyOf(Blocks.OAK_LOG)));
     public static final Block WILDHAZEL_PLANKS = registerBlock("wildhazel_planks",
