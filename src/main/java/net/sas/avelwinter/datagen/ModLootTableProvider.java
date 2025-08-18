@@ -12,6 +12,7 @@ public class ModLootTableProvider extends FabricBlockLootTableProvider {
 
     @Override
     public void generate() {
+        addDrop(ModBlocks.WILDHAZEL_WOOD, ModBlocks.WILDHAZEL_LOG);
         addDrop(ModBlocks.REDMAPLE_FLOWER);
         addPottedPlantDrops(ModBlocks.POTTED_REDMAPLE_FLOWER);
         addDrop(ModBlocks.REDMAPLE_FLOWER_LONG, ModBlocks.REDMAPLE_FLOWER);
@@ -25,5 +26,11 @@ public class ModLootTableProvider extends FabricBlockLootTableProvider {
         addDrop(ModBlocks.REDMAPLE_FENSE_GATE);
         addDrop(ModBlocks.REDMAPLE_PLANKS_SLAB_TWO, slabDrops(ModBlocks.REDMAPLE_PLANKS_SLAB_TWO));
         addDrop(ModBlocks.REDMAPLE_STAIRS_TWO);
+        addDrop(ModBlocks.WILDHAZEL_FENSE);
+        addDrop(ModBlocks.WILDHAZEL_FENSE_GATE);
+        addDrop(ModBlocks.WILDHAZEL_BUTTON);
+        addDrop(ModBlocks.WILDHAZEL_PRESSURE_PLATE);
+        addDrop(ModBlocks.WILDHAZEL_STAIRS);
+        addDrop(ModBlocks.WILDHAZEL_SLAB, slabDrops(ModBlocks.WILDHAZEL_SLAB));
     }
 }

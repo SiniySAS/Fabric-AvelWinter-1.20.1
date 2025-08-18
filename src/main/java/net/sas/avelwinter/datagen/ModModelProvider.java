@@ -18,6 +18,15 @@ public class ModModelProvider extends FabricModelProvider {
     public void generateBlockStateModels(BlockStateModelGenerator blockStateModelGenerator) {
         blockStateModelGenerator.registerFlowerPotPlant(ModBlocks.REDMAPLE_FLOWER, ModBlocks.POTTED_REDMAPLE_FLOWER, BlockStateModelGenerator.TintType.NOT_TINTED);
         blockStateModelGenerator.registerLog(ModBlocks.REDMAPLE_LOG).log(ModBlocks.REDMAPLE_LOG).wood(ModBlocks.REDMAPLE_WOOD);
+        blockStateModelGenerator.registerLog(ModBlocks.WILDHAZEL_LOG).wood(ModBlocks.WILDHAZEL_WOOD);
+
+        BlockStateModelGenerator.BlockTexturePool wildhazel = blockStateModelGenerator.registerCubeAllModelTexturePool(ModBlocks.WILDHAZEL_PLANKS);
+        wildhazel.slab(ModBlocks.WILDHAZEL_SLAB);
+        wildhazel.stairs(ModBlocks.WILDHAZEL_STAIRS);
+        wildhazel.button(ModBlocks.WILDHAZEL_BUTTON);
+        wildhazel.fence(ModBlocks.WILDHAZEL_FENSE);
+        wildhazel.fenceGate(ModBlocks.WILDHAZEL_FENSE_GATE);
+        wildhazel.pressurePlate(ModBlocks.WILDHAZEL_PRESSURE_PLATE);
 
         BlockStateModelGenerator.BlockTexturePool redmaplePlanksPoolTwo = blockStateModelGenerator.registerCubeAllModelTexturePool(ModBlocks.REDMAPLE_PLANKS_TWO);
         redmaplePlanksPoolTwo.slab(ModBlocks.REDMAPLE_PLANKS_SLAB_TWO);

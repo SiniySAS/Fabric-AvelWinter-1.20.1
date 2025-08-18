@@ -19,8 +19,10 @@ public class ModBlockTagProvider extends FabricTagProvider.BlockTagProvider {
         getOrCreateTagBuilder(ModTags.Blocks.AVEL_FLOWERS)
                 .add(ModBlocks.REDMAPLE_FLOWER);
         getOrCreateTagBuilder(BlockTags.FENCES)
-                .add(ModBlocks.REDMAPLE_FENSE);
+                .add(ModBlocks.REDMAPLE_FENSE)
+                .add(ModBlocks.WILDHAZEL_FENSE);
         getOrCreateTagBuilder(BlockTags.FENCE_GATES)
-                .add(ModBlocks.REDMAPLE_FENSE_GATE);
+                .add(ModBlocks.REDMAPLE_FENSE_GATE)
+                .add(ModBlocks.WILDHAZEL_FENSE_GATE);
     }
 }

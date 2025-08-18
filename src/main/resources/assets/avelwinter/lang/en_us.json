@@ -20,8 +20,18 @@
   "block.avelwinter.iva_vine": "Лоза Гига мега грустной вкусной супер ивы",
   "block.avelwinter.snow_grass": "Снег трава",
   "block.avelwinter.icicle": "Сосулька",
-  "block.avelwinter.wildhazel_log": "Дикий орешник",
+  "block.avelwinter.wildhazel_log": "Древесина дикого орешника",
+  "block.avelwinter.wildhazel_wood": "Дикий орешник",
   "block.avelwinter.wildhazel_planks": "Доски дикого орешника",
+  "block.avelwinter.wildhazel_stairs": "Ступеньки из орешника",
+  "block.avelwinter.wildhazel_slab": "Плита из орешника",
+  "block.avelwinter.wildhazel_fense": "Забор из орешника",
+  "block.avelwinter.wildhazel_fense_gate": "Калитка из орешника",
+  "block.avelwinter.wildhazel_button": "Кнопка из орешника",
+  "block.avelwinter.wildhazel_pressure_plate": "Нажимная плита из орешника",
+
+
+
   "block.avelwinter.wildhazel_listva": "Листва дикого орешника",
   "block.avelwinter.hewn_wildhazel_log": "Обтёсанный дикий орешник",
   "block.avelwinter.grass_block_maplebiom": "Мрачная трава",

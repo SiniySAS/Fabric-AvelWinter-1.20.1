@@ -81,10 +81,26 @@ public class ModBlocks {
             new PillarBlock(FabricBlockSettings.copyOf(Blocks.OAK_LOG)));
     public static final Block WILDHAZEL_PLANKS = registerBlock("wildhazel_planks",
             new Block(FabricBlockSettings.copyOf(Blocks.OAK_PLANKS)));
+    public static final Block WILDHAZEL_STAIRS = registerBlock("wildhazel_stairs",
+            new StairsBlock(ModBlocks.WILDHAZEL_PLANKS.getDefaultState(),FabricBlockSettings.copyOf(Blocks.OAK_STAIRS)));
+    public static final Block WILDHAZEL_SLAB = registerBlock("wildhazel_slab",
+            new SlabBlock(FabricBlockSettings.copyOf(Blocks.OAK_SLAB)));
+    public static final Block WILDHAZEL_BUTTON = registerBlock("wildhazel_button",
+            new ButtonBlock(FabricBlockSettings.copyOf(Blocks.OAK_BUTTON), BlockSetType.IRON, 10, true));
+    public static final Block WILDHAZEL_PRESSURE_PLATE = registerBlock("wildhazel_pressure_plate",
+            new PressurePlateBlock(PressurePlateBlock.ActivationRule.EVERYTHING,FabricBlockSettings.copyOf(Blocks.OAK_PRESSURE_PLATE), BlockSetType.IRON));
+    public static final Block WILDHAZEL_FENSE = registerBlock("wildhazel_fense",
+            new FenceBlock(FabricBlockSettings.copyOf(Blocks.OAK_FENCE)));
+    public static final Block WILDHAZEL_FENSE_GATE = registerBlock("wildhazel_fense_gate",
+            new FenceGateBlock(FabricBlockSettings.copyOf(Blocks.OAK_FENCE_GATE), WoodType.ACACIA));
+
+
     public static final Block WILDHAZEL_LISTVA = registerBlock("wildhazel_listva",
             new LeavesBlock(FabricBlockSettings.copyOf(Blocks.OAK_LEAVES)));
     public static final Block HEWN_WILDHAZEL_LOG = registerBlock("hewn_wildhazel_log",
             new PillarBlock(FabricBlockSettings.copyOf(Blocks.STRIPPED_OAK_LOG)));
+    public static final Block WILDHAZEL_WOOD = registerBlock("wildhazel_wood",
+            new PillarBlock(FabricBlockSettings.copyOf(Blocks.OAK_WOOD)));
     public static final Block IVA_VINE = registerBlock("iva_vine",
             new VineBlock(FabricBlockSettings.copyOf(Blocks.VINE)));
     public static final Block IVA_LOG = registerBlock("iva_log",

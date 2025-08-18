@@ -49,8 +49,15 @@ public class ModItemGroups {
             FabricItemGroup.builder().displayName(Text.translatable("itemgroup.wood"))
                     .icon(() -> new ItemStack(ModBlocks.WILDHAZEL_PLANKS)).entries((displayContext, entries) -> {
 
+                        entries.add(ModBlocks.WILDHAZEL_WOOD);
                         entries.add(ModBlocks.WILDHAZEL_LOG);
+                        entries.add(ModBlocks.WILDHAZEL_STAIRS);
                         entries.add(ModBlocks.WILDHAZEL_PLANKS);
+                        entries.add(ModBlocks.WILDHAZEL_SLAB);
+                        entries.add(ModBlocks.WILDHAZEL_BUTTON);
+                        entries.add(ModBlocks.WILDHAZEL_PRESSURE_PLATE);
+                        entries.add(ModBlocks.WILDHAZEL_FENSE);
+                        entries.add(ModBlocks.WILDHAZEL_FENSE_GATE);
                         entries.add(ModBlocks.WILDHAZEL_LISTVA);
                         entries.add(ModBlocks.HEWN_WILDHAZEL_LOG);
                         entries.add(ModBlocks.GRASS_BLOCK_MAPLEBIOM);
