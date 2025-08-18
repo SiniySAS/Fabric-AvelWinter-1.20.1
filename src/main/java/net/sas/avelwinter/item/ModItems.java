@@ -7,10 +7,12 @@ import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
 import net.fabricmc.fabric.api.object.builder.v1.block.FabricBlockSettings;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemGroups;
+import net.minecraft.item.SpawnEggItem;
 import net.minecraft.registry.Registries;
 import net.minecraft.registry.Registry;
 import net.minecraft.util.Identifier;
 import net.sas.avelwinter.AvelWinter;
+import net.sas.avelwinter.entity.ModEntities;
 import net.sas.avelwinter.item.custom.ChaosEmeraldItem;
 
 public class ModItems {
@@ -19,6 +21,8 @@ public class ModItems {
             new ChaosEmeraldItem(new FabricItemSettings()));
     public static final Item COLD_CRYSTAL_SHARD = registerItem("cold_crystal_shard",
             new Item(new FabricItemSettings()));
+    public static final Item BLUE_WOLF_SPAWN_EGG = registerItem("blue_wolf_spawn_egg",
+            new SpawnEggItem(ModEntities.BLUEWOLF, 0x8fbceb,0x31c5f8, new FabricItemSettings()));
 
     private static void addItemsToIngredientItemGroup(FabricItemGroupEntries entries) {
         entries.add(CHAOSEMERALD);
