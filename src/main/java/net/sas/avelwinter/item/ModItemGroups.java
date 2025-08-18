@@ -57,6 +57,7 @@ public class ModItemGroups {
                         entries.add(ModBlocks.GRASS_BLOCK_BOT_MAPLEBIOM);
                         entries.add(ModBlocks.REDMAPLE_LISTVA);
                         entries.add(ModBlocks.REDMAPLE_LOG);
+                        entries.add(ModBlocks.REDMAPLE_WOOD);
                         entries.add(ModBlocks.HEWN_REDMAPLE_LOG);
                         entries.add(ModBlocks.REDMAPLE_PLANKS);
                         entries.add(ModBlocks.REDMAPLE_PLANKS_TWO);
@@ -64,6 +65,14 @@ public class ModItemGroups {
                         entries.add(ModBlocks.REDMAPLE_PETALS);
                         entries.add(ModBlocks.REDMAPLE_FLOWER);
                         entries.add(ModBlocks.REDMAPLE_FLOWER_LONG);
+                        entries.add(ModBlocks.REDMAPLE_FENSE);
+                        entries.add(ModBlocks.REDMAPLE_PLANKS_BUTTON);
+                        entries.add(ModBlocks.REDMAPLE_FENSE_GATE);
+                        entries.add(ModBlocks.REDMAPLE_STAIRS);
+                        entries.add(ModBlocks.REDMAPLE_PLANKS_SLAB);
+                        entries.add(ModBlocks.REDMAPLE_PLANKS_PRESSURE_PLATE);
+                        entries.add(ModBlocks.REDMAPLE_STAIRS_TWO);
+                        entries.add(ModBlocks.REDMAPLE_PLANKS_SLAB_TWO);
 
                     }).build());
 

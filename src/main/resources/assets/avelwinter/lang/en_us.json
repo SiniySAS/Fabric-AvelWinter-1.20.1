@@ -28,6 +28,7 @@
   "block.avelwinter.grass_block_bot_maplebiom": "Мрачная почва",
   "block.avelwinter.redmaple_listva": "Листва клёна",
   "block.avelwinter.redmaple_log": "Древесина клёна",
+  "block.avelwinter.redmaple_wood": "Клён",
   "block.avelwinter.hewn_redmaple_log": "Обтёсанный клён",
   "block.avelwinter.redmaple_planks": "Кленовая доска",
   "block.avelwinter.redmaple_planlks_two": "Кленовая паркетная доска",
@@ -35,6 +36,15 @@
   "block.avelwinter.redmaple_petals": "Листья клёна",
   "block.avelwinter.redmaple_flower": "Краснючий цветок",
   "block.avelwinter.redmaple_flower_long": "Длинющий краснючий цветок",
+  "block.avelwinter.redmaple_planks_stairs":"Клиновые ступеньки",
+  "block.avelwinter.redmaple_planks_slab": "Клиновая плита",
+  "block.avelwinter.redmaple_planks_button": "Клиновая кнопка",
+  "block.avelwinter.redmaple_planks_pressure_plate": "Клиновая нажимная плита",
+  "block.avelwinter.redmaple_fense":"Клиновый забор",
+  "block.avelwinter.redmaple_fense_gate": "Клиновая калитка",
+  "block.avelwinter.redmaple_planks_slab_two": "Клиновая плита ДВА",
+  "block.avelwinter.redmaple_stairs_two":"Клиновые ступеньки ДВА",
+
 
   "itemgroup.wood": "Aфериум: Деревья",
   "itemgroup.test": "Афериум: Вечная зима",

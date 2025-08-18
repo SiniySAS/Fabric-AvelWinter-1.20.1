@@ -1,8 +1,6 @@
 {
   "replace": false,
   "values": [
-    "avelwinter:redmaple_flower",
-    "avelwinter:redmaple_flower_bot",
-    "avelwinter:redmape_flower_top"
+    "avelwinter:redmaple_flower"
   ]
 }

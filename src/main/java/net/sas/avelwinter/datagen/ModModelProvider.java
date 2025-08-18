@@ -17,6 +17,20 @@ public class ModModelProvider extends FabricModelProvider {
     @Override
     public void generateBlockStateModels(BlockStateModelGenerator blockStateModelGenerator) {
         blockStateModelGenerator.registerFlowerPotPlant(ModBlocks.REDMAPLE_FLOWER, ModBlocks.POTTED_REDMAPLE_FLOWER, BlockStateModelGenerator.TintType.NOT_TINTED);
+        blockStateModelGenerator.registerLog(ModBlocks.REDMAPLE_LOG).log(ModBlocks.REDMAPLE_LOG).wood(ModBlocks.REDMAPLE_WOOD);
+
+        BlockStateModelGenerator.BlockTexturePool redmaplePlanksPoolTwo = blockStateModelGenerator.registerCubeAllModelTexturePool(ModBlocks.REDMAPLE_PLANKS_TWO);
+        redmaplePlanksPoolTwo.slab(ModBlocks.REDMAPLE_PLANKS_SLAB_TWO);
+        redmaplePlanksPoolTwo.stairs(ModBlocks.REDMAPLE_STAIRS_TWO);
+
+
+        BlockStateModelGenerator.BlockTexturePool redmaplePlanksPool = blockStateModelGenerator.registerCubeAllModelTexturePool(ModBlocks.REDMAPLE_PLANKS);
+        redmaplePlanksPool.slab(ModBlocks.REDMAPLE_PLANKS_SLAB);
+        redmaplePlanksPool.stairs(ModBlocks.REDMAPLE_STAIRS);
+        redmaplePlanksPool.button(ModBlocks.REDMAPLE_PLANKS_BUTTON);
+        redmaplePlanksPool.pressurePlate(ModBlocks.REDMAPLE_PLANKS_PRESSURE_PLATE);
+        redmaplePlanksPool.fence(ModBlocks.REDMAPLE_FENSE);
+        redmaplePlanksPool.fenceGate(ModBlocks.REDMAPLE_FENSE_GATE);
     }
 
     @Override

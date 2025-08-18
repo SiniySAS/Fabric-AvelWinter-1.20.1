@@ -15,5 +15,15 @@ public class ModLootTableProvider extends FabricBlockLootTableProvider {
         addDrop(ModBlocks.REDMAPLE_FLOWER);
         addPottedPlantDrops(ModBlocks.POTTED_REDMAPLE_FLOWER);
         addDrop(ModBlocks.REDMAPLE_FLOWER_LONG, ModBlocks.REDMAPLE_FLOWER);
+        addDrop(ModBlocks.REDMAPLE_PLANKS);
+        addDrop(ModBlocks.REDMAPLE_PLANKS_TWO);
+        addDrop(ModBlocks.REDMAPLE_PLANKS_BUTTON);
+        addDrop(ModBlocks.REDMAPLE_PLANKS_PRESSURE_PLATE);
+        addDrop(ModBlocks.REDMAPLE_STAIRS);
+        addDrop(ModBlocks.REDMAPLE_PLANKS_SLAB, slabDrops(ModBlocks.REDMAPLE_PLANKS_SLAB));
+        addDrop(ModBlocks.REDMAPLE_FENSE);
+        addDrop(ModBlocks.REDMAPLE_FENSE_GATE);
+        addDrop(ModBlocks.REDMAPLE_PLANKS_SLAB_TWO, slabDrops(ModBlocks.REDMAPLE_PLANKS_SLAB_TWO));
+        addDrop(ModBlocks.REDMAPLE_STAIRS_TWO);
     }
 }

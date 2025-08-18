@@ -1,4 +1,14 @@
-// 1.20.1	2025-08-17T18:36:04.8608155	Avel Winter/Block Loot Tables
+// 1.20.1	2025-08-18T03:17:02.3293015	Avel Winter/Block Loot Tables
+2360bf9deb942af230575db7004ddecba009f6fe data\avelwinter\loot_tables\blocks\redmaple_fense.json
+efe431d327988737cdf6c89234b6aa5835732b1b data\avelwinter\loot_tables\blocks\redmaple_flower_long.json
+1283d46d2f5b181255061db828b4b3c9fc86326f data\avelwinter\loot_tables\blocks\redmaple_stairs.json
+4645ffc176a9bfb4e9e27a97464e98ca9fd3572d data\avelwinter\loot_tables\blocks\redmaple_planks_pressure_plate.json
+147a29a28a1f7b8f7c55135752ce8392c411da68 data\avelwinter\loot_tables\blocks\redmaple_planks_slab_two.json
+5059b5154a35f68cedab09c24e4f01b1c4ba2ae9 data\avelwinter\loot_tables\blocks\redmaple_planks_two.json
+9ed75621e9422c32b4a67d93f500247ae43c3572 data\avelwinter\loot_tables\blocks\redmaple_planks_button.json
 2df29b506836ffd72996328d49e7764d045b1485 data\avelwinter\loot_tables\blocks\potted_redmaple_flower.json
+c10591686d9381576c8fe6594ae442432933abef data\avelwinter\loot_tables\blocks\redmaple_planks_slab.json
+958a0ebc519b85593a23a50fc4c8b242bb12468c data\avelwinter\loot_tables\blocks\redmaple_fense_gate.json
 efe431d327988737cdf6c89234b6aa5835732b1b data\avelwinter\loot_tables\blocks\redmaple_flower.json
-efe431d327988737cdf6c89234b6aa5835732b1b data\avelwinter\loot_tables\blocks\redmape_flower_top.json
+2daec24ee9cab0969e09ffcec147a98bd6005880 data\avelwinter\loot_tables\blocks\redmaple_planks.json
+aabbda35353a541db3afb4804b68b798cc1d41aa data\avelwinter\loot_tables\blocks\redmaple_stairs_two.json

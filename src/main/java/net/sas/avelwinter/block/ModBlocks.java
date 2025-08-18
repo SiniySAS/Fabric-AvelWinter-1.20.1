@@ -35,9 +35,18 @@ public class ModBlocks {
                     .pistonBehavior(PistonBehavior.DESTROY)
                     .solidBlock(Blocks::never)));
 
-
+    public static final Block REDMAPLE_PLANKS_SLAB = registerBlock("redmaple_planks_slab",
+            new SlabBlock(FabricBlockSettings.copyOf(Blocks.OAK_SLAB)));
+    public static final Block REDMAPLE_PLANKS_BUTTON = registerBlock("redmaple_planks_button",
+            new ButtonBlock(FabricBlockSettings.copyOf(Blocks.OAK_BUTTON), BlockSetType.IRON, 10, true));
+    public static final Block REDMAPLE_PLANKS_PRESSURE_PLATE = registerBlock("redmaple_planks_pressure_plate",
+            new PressurePlateBlock(PressurePlateBlock.ActivationRule.EVERYTHING,FabricBlockSettings.copyOf(Blocks.OAK_PRESSURE_PLATE), BlockSetType.IRON));
     public static final Block REDMAPLE_FLOWER_LONG = registerBlock("redmaple_flower_long",
             new TallFlowerBlock(FabricBlockSettings.copyOf(Blocks.LILAC)));
+    public static final Block REDMAPLE_FENSE = registerBlock("redmaple_fense",
+            new FenceBlock(FabricBlockSettings.copyOf(Blocks.OAK_FENCE)));
+    public static final Block REDMAPLE_FENSE_GATE = registerBlock("redmaple_fense_gate",
+            new FenceGateBlock(FabricBlockSettings.copyOf(Blocks.OAK_FENCE_GATE), WoodType.ACACIA));
     public static final Block REDMAPLE_FLOWER = registerBlock("redmaple_flower",
             new FlowerBlock(StatusEffects.HEALTH_BOOST, 10, FabricBlockSettings.copyOf(Blocks.ALLIUM)));
     public static final Block POTTED_REDMAPLE_FLOWER = registerBlock("potted_redmaple_flower",
@@ -48,10 +57,18 @@ public class ModBlocks {
             new FernBlock(FabricBlockSettings.copyOf(Blocks.GRASS)));
     public static final Block REDMAPLE_PLANKS_TWO = registerBlock("redmaple_planks_two",
             new Block(FabricBlockSettings.copyOf(Blocks.OAK_PLANKS)));
+    public static final Block REDMAPLE_STAIRS_TWO = registerBlock("redmaple_stairs_two",
+            new StairsBlock(ModBlocks.REDMAPLE_PLANKS_TWO.getDefaultState(),FabricBlockSettings.copyOf(Blocks.OAK_STAIRS)));
+    public static final Block REDMAPLE_PLANKS_SLAB_TWO = registerBlock("redmaple_planks_slab_two",
+            new SlabBlock(FabricBlockSettings.copyOf(Blocks.OAK_SLAB)));
     public static final Block REDMAPLE_PLANKS = registerBlock("redmaple_planks",
             new Block(FabricBlockSettings.copyOf(Blocks.OAK_PLANKS)));
+    public static final Block REDMAPLE_STAIRS = registerBlock("redmaple_stairs",
+            new StairsBlock(ModBlocks.REDMAPLE_PLANKS.getDefaultState(),FabricBlockSettings.copyOf(Blocks.OAK_STAIRS)));
     public static final Block HEWN_REDMAPLE_LOG = registerBlock("hewn_redmaple_log",
             new PillarBlock(FabricBlockSettings.copyOf(Blocks.STRIPPED_OAK_LOG)));
+    public static final Block REDMAPLE_WOOD = registerBlock("redmaple_wood",
+            new PillarBlock(FabricBlockSettings.copyOf(Blocks.OAK_WOOD)));
     public static final Block REDMAPLE_LOG = registerBlock("redmaple_log",
             new PillarBlock(FabricBlockSettings.copyOf(Blocks.OAK_LOG)));
     public static final Block REDMAPLE_LISTVA = registerBlock("redmaple_listva",

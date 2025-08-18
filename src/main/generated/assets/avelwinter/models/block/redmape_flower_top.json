@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:block/cross",
-  "textures": {
-    "cross": "avelwinter:block/redmape_flower_top"
-  }
-}
