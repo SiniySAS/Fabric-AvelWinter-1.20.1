@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "avelwinter:block/redmaple_planks_slab_two"
+    },
+    "type=double": {
+      "model": "avelwinter:block/redmaple_planks_two"
+    },
+    "type=top": {
+      "model": "avelwinter:block/redmaple_planks_slab_two_top"
+    }
+  }
+}

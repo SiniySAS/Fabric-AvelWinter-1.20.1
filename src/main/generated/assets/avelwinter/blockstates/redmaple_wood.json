@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "avelwinter:block/redmaple_wood",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "avelwinter:block/redmaple_wood"
+    },
+    "axis=z": {
+      "model": "avelwinter:block/redmaple_wood",
+      "x": 90
+    }
+  }
+}

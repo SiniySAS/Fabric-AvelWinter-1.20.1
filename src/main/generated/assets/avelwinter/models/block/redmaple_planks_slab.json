@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "avelwinter:block/redmaple_planks",
+    "side": "avelwinter:block/redmaple_planks",
+    "top": "avelwinter:block/redmaple_planks"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "avelwinter:block/wildhazel_slab"
+    },
+    "type=double": {
+      "model": "avelwinter:block/wildhazel_planks"
+    },
+    "type=top": {
+      "model": "avelwinter:block/wildhazel_slab_top"
+    }
+  }
+}

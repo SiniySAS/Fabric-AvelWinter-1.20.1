@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "avelwinter:block/redmaple_log",
+    "side": "avelwinter:block/redmaple_log"
+  }
+}

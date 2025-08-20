@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "avelwinter:block/wildhazel_planks",
+    "side": "avelwinter:block/wildhazel_planks",
+    "top": "avelwinter:block/wildhazel_planks"
+  }
+}
