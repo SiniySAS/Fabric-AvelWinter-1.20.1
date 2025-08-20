@@ -1,4 +1,4 @@
-package net.sas.avelwinter.entity.client;
+package net.sas.avelwinter.entity.client.BlueWolf;
 
 import net.minecraft.client.render.VertexConsumerProvider;
 import net.minecraft.client.render.entity.EntityRendererFactory;
@@ -6,6 +6,7 @@ import net.minecraft.client.render.entity.MobEntityRenderer;
 import net.minecraft.client.util.math.MatrixStack;
 import net.minecraft.util.Identifier;
 import net.sas.avelwinter.AvelWinter;
+import net.sas.avelwinter.entity.client.ModModelLayers;
 import net.sas.avelwinter.entity.custom.BlueWolfEntity;
 
 public class BlueWolfRenderer extends MobEntityRenderer<BlueWolfEntity, BlueWolfModel<BlueWolfEntity>> {

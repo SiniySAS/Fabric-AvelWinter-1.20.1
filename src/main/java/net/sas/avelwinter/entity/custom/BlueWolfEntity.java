@@ -16,6 +16,7 @@ import net.minecraft.item.Items;
 import net.minecraft.recipe.Ingredient;
 import net.minecraft.server.world.ServerWorld;
 import net.minecraft.sound.SoundEvent;
+import net.minecraft.sound.SoundEvents;
 import net.minecraft.world.World;
 import net.sas.avelwinter.entity.ModEntities;
 import net.sas.avelwinter.sound.ModSounds;
@@ -66,8 +67,8 @@ public class BlueWolfEntity extends AnimalEntity {
 
     public static DefaultAttributeContainer.Builder createBlueWolfAttributes() {
         return MobEntity.createMobAttributes()
-                .add(EntityAttributes.GENERIC_MAX_HEALTH, 30)
-                .add(EntityAttributes.GENERIC_MOVEMENT_SPEED, 1)
+                .add(EntityAttributes.GENERIC_MAX_HEALTH, 8.0)
+                .add(EntityAttributes.GENERIC_MOVEMENT_SPEED, 0.3F)
                 .add(EntityAttributes.GENERIC_ATTACK_DAMAGE, 3);
     }
 

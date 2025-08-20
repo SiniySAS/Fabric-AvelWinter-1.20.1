@@ -3,16 +3,15 @@ package net.sas.avelwinter;
 import net.fabricmc.api.ModInitializer;
 
 import net.fabricmc.fabric.api.object.builder.v1.entity.FabricDefaultAttributeRegistry;
-import net.minecraft.registry.Registries;
-import net.minecraft.registry.Registry;
-import net.minecraft.sound.SoundEvent;
-import net.minecraft.util.Identifier;
 import net.sas.avelwinter.block.ModBlocks;
+
 import net.sas.avelwinter.entity.ModEntities;
+import net.sas.avelwinter.entity.custom.BlueFerret.BlueFerretEntity;
 import net.sas.avelwinter.entity.custom.BlueWolfEntity;
 import net.sas.avelwinter.item.ModItemGroups;
 import net.sas.avelwinter.item.ModItems;
 import net.sas.avelwinter.sound.ModSounds;
+
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -27,6 +26,8 @@ public class AvelWinter implements ModInitializer {
 		ModItems.registerModItems();
 		ModBlocks.registerModBlock();
 		ModSounds.registerSounds();
+
 		FabricDefaultAttributeRegistry.register(ModEntities.BLUEWOLF, BlueWolfEntity.createBlueWolfAttributes());
+		FabricDefaultAttributeRegistry.register(ModEntities.BLUEFERRET, BlueFerretEntity.setAttributes());
 	}
 }

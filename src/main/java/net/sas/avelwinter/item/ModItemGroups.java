@@ -39,6 +39,7 @@ public class ModItemGroups {
                         entries.add(ModBlocks.IVA_LEAVES);
                         entries.add(ModBlocks.IVA_VINE);
                         entries.add(ModItems.BLUE_WOLF_SPAWN_EGG);
+                        entries.add(ModItems.BLUE_FERRET_SPAWN_EGG);
 
 
 

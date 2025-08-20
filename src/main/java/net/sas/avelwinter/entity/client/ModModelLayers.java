@@ -7,4 +7,6 @@ import net.sas.avelwinter.AvelWinter;
 public class ModModelLayers {
     public static final EntityModelLayer BLUEWOLF =
             new EntityModelLayer(new Identifier(AvelWinter.MOD_ID,"bluewolf"), "main");
+    public static final EntityModelLayer BLUEFERRET =
+            new EntityModelLayer(new Identifier(AvelWinter.MOD_ID, "blueferret"),"main");
 }

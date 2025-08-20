@@ -13,6 +13,7 @@ import net.minecraft.entity.LivingEntity;
 import net.minecraft.entity.damage.DamageSource;
 import net.minecraft.fluid.Fluids;
 import net.minecraft.server.world.ServerWorld;
+import net.minecraft.state.property.EnumProperty;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.util.math.Box;
 import net.minecraft.util.math.Direction;
@@ -20,6 +21,7 @@ import net.minecraft.util.math.random.Random;
 import net.minecraft.world.World;
 import net.minecraft.world.WorldAccess;
 import net.minecraft.world.WorldEvents;
+import net.minecraft.world.WorldView;
 import net.sas.avelwinter.block.ModBlocks;
 import org.jetbrains.annotations.Nullable;
 
@@ -27,8 +29,11 @@ import java.util.Optional;
 import java.util.function.BiPredicate;
 import java.util.function.Predicate;
 
+
+
 public class Icicle extends PointedDripstoneBlock {
     public Icicle(Settings settings) {super(settings);}
+
 
 
 
@@ -97,5 +102,4 @@ public class Icicle extends PointedDripstoneBlock {
             super.onLandedUpon(world, state, pos, entity, fallDistance);
         }
     }
-
 }

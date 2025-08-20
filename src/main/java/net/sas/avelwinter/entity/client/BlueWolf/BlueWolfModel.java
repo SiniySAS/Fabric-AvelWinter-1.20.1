@@ -1,11 +1,9 @@
-package net.sas.avelwinter.entity.client;
+package net.sas.avelwinter.entity.client.BlueWolf;
 
 import net.minecraft.client.model.*;
 import net.minecraft.client.render.VertexConsumer;
-import net.minecraft.client.render.entity.model.EntityModel;
 import net.minecraft.client.render.entity.model.SinglePartEntityModel;
 import net.minecraft.client.util.math.MatrixStack;
-import net.minecraft.entity.Entity;
 import net.minecraft.util.math.MathHelper;
 import net.sas.avelwinter.entity.animation.ModAnimations;
 import net.sas.avelwinter.entity.custom.BlueWolfEntity;

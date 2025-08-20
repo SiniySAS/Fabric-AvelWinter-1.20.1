@@ -5,12 +5,11 @@ import net.fabricmc.fabric.api.blockrenderlayer.v1.BlockRenderLayerMap;
 import net.fabricmc.fabric.api.client.rendering.v1.EntityModelLayerRegistry;
 import net.fabricmc.fabric.api.client.rendering.v1.EntityRendererRegistry;
 import net.minecraft.client.render.RenderLayer;
-import net.minecraft.client.render.entity.model.EntityModelLayer;
-import net.sas.avelwinter.block.ModBlocks;
 import net.sas.avelwinter.entity.ModEntities;
-import net.sas.avelwinter.entity.client.BlueWolfModel;
-import net.sas.avelwinter.entity.client.BlueWolfRenderer;
-import net.sas.avelwinter.entity.client.ModModelLayers;
+import net.sas.avelwinter.entity.client.*;
+import net.sas.avelwinter.entity.client.BlueFerret.BlueFerretRenderer;
+import net.sas.avelwinter.entity.client.BlueWolf.BlueWolfModel;
+import net.sas.avelwinter.entity.client.BlueWolf.BlueWolfRenderer;
 
 import static net.sas.avelwinter.block.ModBlocks.*;
 
@@ -21,6 +20,7 @@ public class AvelWinterClient implements ClientModInitializer {
 
 
         EntityRendererRegistry.register(ModEntities.BLUEWOLF, BlueWolfRenderer::new);
+        EntityRendererRegistry.register(ModEntities.BLUEFERRET, BlueFerretRenderer::new);
         EntityModelLayerRegistry.registerModelLayer(ModModelLayers.BLUEWOLF, BlueWolfModel::getTexturedModelData);
     }
 }

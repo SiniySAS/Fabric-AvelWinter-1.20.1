@@ -8,10 +8,16 @@ import net.minecraft.registry.Registries;
 import net.minecraft.registry.Registry;
 import net.minecraft.util.Identifier;
 import net.sas.avelwinter.AvelWinter;
+import net.sas.avelwinter.entity.custom.BlueFerret.BlueFerretEntity;
 import net.sas.avelwinter.entity.custom.BlueWolfEntity;
 
 public class ModEntities {
     public static final EntityType<BlueWolfEntity> BLUEWOLF = Registry.register(Registries.ENTITY_TYPE,
             new Identifier(AvelWinter.MOD_ID, "bluewolf"),
-            FabricEntityTypeBuilder.create(SpawnGroup.CREATURE, BlueWolfEntity::new).dimensions(EntityDimensions.fixed(3f,2f)).build());
+            FabricEntityTypeBuilder.create(SpawnGroup.CREATURE, BlueWolfEntity::new)
+                    .dimensions(EntityDimensions.fixed(3f,2f)).build());
+    public static final EntityType<BlueFerretEntity> BLUEFERRET = Registry.register(Registries.ENTITY_TYPE,
+            new Identifier(AvelWinter.MOD_ID, "blueferret"),
+            FabricEntityTypeBuilder.create(SpawnGroup.CREATURE, BlueFerretEntity::new)
+                    .dimensions(EntityDimensions.fixed(1.5f,1.75f)).build());
 }

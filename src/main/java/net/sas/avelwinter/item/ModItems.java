@@ -23,6 +23,8 @@ public class ModItems {
             new Item(new FabricItemSettings()));
     public static final Item BLUE_WOLF_SPAWN_EGG = registerItem("blue_wolf_spawn_egg",
             new SpawnEggItem(ModEntities.BLUEWOLF, 0x8fbceb,0x31c5f8, new FabricItemSettings()));
+    public static final Item BLUE_FERRET_SPAWN_EGG = registerItem("blue_ferret_spawn_egg",
+            new SpawnEggItem(ModEntities.BLUEFERRET,0x008bff, 0xb9dfff, new FabricItemSettings()));
 
     private static void addItemsToIngredientItemGroup(FabricItemGroupEntries entries) {
         entries.add(CHAOSEMERALD);
