@@ -71,8 +71,11 @@ public class BlueFerretEntity extends AnimalEntity implements GeoEntity {
 
 
     @Override
-    public @Nullable PassiveEntity createChild(ServerWorld world, PassiveEntity entity) {
-        return ModEntities.BLUEFERRET.create(world);
+    public PassiveEntity createChild(ServerWorld world, PassiveEntity entity) {
+        BlueFerretEntity baby = ModEntities.BLUEFERRET.create(world);
+        BlueFerretVariant variant = Util.getRandom(BlueFerretVariant.values(), this.random);
+        baby.setVariant(variant);
+        return baby;
     }
 
     @Override
