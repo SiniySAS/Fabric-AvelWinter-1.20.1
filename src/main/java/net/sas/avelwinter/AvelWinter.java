@@ -7,7 +7,7 @@ import net.sas.avelwinter.block.ModBlocks;
 
 import net.sas.avelwinter.entity.ModEntities;
 import net.sas.avelwinter.entity.custom.BlueFerret.BlueFerretEntity;
-import net.sas.avelwinter.entity.custom.BlueWolfEntity;
+
 import net.sas.avelwinter.item.ModItemGroups;
 import net.sas.avelwinter.item.ModItems;
 import net.sas.avelwinter.sound.ModSounds;
@@ -27,7 +27,8 @@ public class AvelWinter implements ModInitializer {
 		ModBlocks.registerModBlock();
 		ModSounds.registerSounds();
 
-		FabricDefaultAttributeRegistry.register(ModEntities.BLUEWOLF, BlueWolfEntity.createBlueWolfAttributes());
+
 		FabricDefaultAttributeRegistry.register(ModEntities.BLUEFERRET, BlueFerretEntity.setAttributes());
+		FabricDefaultAttributeRegistry.register(ModEntities.BLUEWOLF,BlueFerretEntity.setAttributes());
 	}
 }

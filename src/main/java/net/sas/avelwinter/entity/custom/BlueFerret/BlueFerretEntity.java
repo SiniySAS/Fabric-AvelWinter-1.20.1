@@ -6,6 +6,7 @@ import net.minecraft.entity.SpawnReason;
 import net.minecraft.entity.ai.goal.*;
 import net.minecraft.entity.attribute.DefaultAttributeContainer;
 import net.minecraft.entity.attribute.EntityAttributes;
+import net.minecraft.entity.damage.DamageSource;
 import net.minecraft.entity.data.DataTracker;
 import net.minecraft.entity.data.TrackedData;
 import net.minecraft.entity.data.TrackedDataHandlerRegistry;
@@ -41,7 +42,7 @@ public class BlueFerretEntity extends AnimalEntity implements GeoEntity {
 
     public static DefaultAttributeContainer.Builder setAttributes() {
         return AnimalEntity.createMobAttributes()
-                .add(EntityAttributes.GENERIC_MAX_HEALTH, 20.0D)
+                .add(EntityAttributes.GENERIC_MAX_HEALTH, 12.0D)
                 .add(EntityAttributes.GENERIC_ATTACK_DAMAGE, 8.0f)
                 .add(EntityAttributes.GENERIC_ATTACK_SPEED, 2.0f)
                 .add(EntityAttributes.GENERIC_MOVEMENT_SPEED, 0.3f);
@@ -83,6 +84,11 @@ public class BlueFerretEntity extends AnimalEntity implements GeoEntity {
         return SoundEvents.ENTITY_AXOLOTL_IDLE_AIR;
     }
 
+    @Override
+    protected @Nullable SoundEvent getHurtSound(DamageSource source) {return SoundEvents.ENTITY_AXOLOTL_HURT;}
+
+    @Override
+    protected @Nullable SoundEvent getDeathSound() {return SoundEvents.ENTITY_AXOLOTL_DEATH;}
 
     @Override
     public void registerControllers(AnimatableManager.ControllerRegistrar controllerRegistrar) {
