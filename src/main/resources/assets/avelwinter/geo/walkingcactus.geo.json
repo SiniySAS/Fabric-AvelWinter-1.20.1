@@ -1,0 +1,68 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.unknown",
+				"texture_width": 128,
+				"texture_height": 128,
+				"visible_bounds_width": 4,
+				"visible_bounds_height": 3.5,
+				"visible_bounds_offset": [0, 1.25, 0]
+			},
+			"bones": [
+				{
+					"name": "body",
+					"pivot": [0, 9.25, 7.75],
+					"rotation": [10, 0, 0],
+					"cubes": [
+						{"origin": [-7.99, 8.85919, -7.92812], "size": [16, 16, 16], "pivot": [0, 9.85919, 8.07188], "rotation": [-10, 0, 0], "uv": [0, 0]},
+						{"origin": [-11, 25.85919, -3.92812], "size": [7, 0, 14], "pivot": [-5, 25.85919, 4.07188], "rotation": [-9.25249, 3.81024, 22.19157], "uv": [34, 32]},
+						{"origin": [-11, 26.35919, -5.92812], "size": [7, 0, 14], "pivot": [-5, 26.35919, 2.07188], "rotation": [-170.59196, 3.40487, 160.28025], "uv": [34, 0]}
+					]
+				},
+				{
+					"name": "RH",
+					"parent": "body",
+					"pivot": [-5, 14, -2],
+					"rotation": [13.34199, -40.73565, -19.9727],
+					"cubes": [
+						{"origin": [-16.12625, 13.90821, -3.12438], "size": [11, 5, 5], "pivot": [-6, 17.75, -1], "rotation": [-27.64195, 33.74924, -29.50791], "uv": [0, 53]}
+					]
+				},
+				{
+					"name": "LH",
+					"parent": "body",
+					"pivot": [5, 14, -2],
+					"rotation": [13.34199, 40.73565, 19.9727],
+					"cubes": [
+						{"origin": [5.12625, 13.90821, -3.12438], "size": [11, 5, 5], "pivot": [6, 17.75, -1], "rotation": [-27.64195, -33.74924, 29.50791], "uv": [0, 53], "mirror": true}
+					]
+				},
+				{
+					"name": "body2",
+					"pivot": [0, 8, 8],
+					"cubes": [
+						{"origin": [-7.99, 4, -8], "size": [16, 5, 16], "uv": [0, 32]}
+					]
+				},
+				{
+					"name": "RL",
+					"parent": "body2",
+					"pivot": [-4.5, 4.5, 0],
+					"cubes": [
+						{"origin": [-7.98, 0, -3], "size": [6, 7, 6], "uv": [58, 57]}
+					]
+				},
+				{
+					"name": "LL",
+					"parent": "body2",
+					"pivot": [5, 5, 0],
+					"cubes": [
+						{"origin": [2, 0, -3], "size": [6, 7, 6], "uv": [62, 0]}
+					]
+				}
+			]
+		}
+	]
+}

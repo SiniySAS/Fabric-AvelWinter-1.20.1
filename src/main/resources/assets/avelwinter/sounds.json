@@ -28,6 +28,13 @@
     "sounds": [
       "avelwinter:bluewolf_walk"
     ]
+  },
+  "walking_cactus_death": {
+    "subtitle": "sounds.avelwinter.walking_cactus_death",
+    "sounds": [
+      "avelwinter:walking_cactus_death"
+    ]
   }
+
 
 }

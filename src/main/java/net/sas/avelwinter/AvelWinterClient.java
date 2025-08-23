@@ -7,7 +7,7 @@ import net.minecraft.client.render.RenderLayer;
 import net.sas.avelwinter.entity.ModEntities;
 import net.sas.avelwinter.entity.client.BlueFerret.BlueFerretRenderer;
 import net.sas.avelwinter.entity.client.BlueWolf.BlueWolfRenderer;
-
+import net.sas.avelwinter.entity.client.Cactus.WalkingCactusRenderer;
 
 
 import static net.sas.avelwinter.block.ModBlocks.*;
@@ -21,6 +21,7 @@ public class AvelWinterClient implements ClientModInitializer {
 
         EntityRendererRegistry.register(ModEntities.BLUEFERRET, BlueFerretRenderer::new);
         EntityRendererRegistry.register(ModEntities.BLUEWOLF, BlueWolfRenderer::new);
+        EntityRendererRegistry.register(ModEntities.WALKING_CACTUS, WalkingCactusRenderer::new);
 
     }
 }

@@ -12,6 +12,7 @@ public class ModSounds {
     public static final SoundEvent BLUEWOLF_CLOSE = registerSoundEvent("bluewolf_close");
     public static final SoundEvent BLUEWOLF_GET_DAMAGE = registerSoundEvent("bluewolf_get_damage");
     public static final SoundEvent BLUEWOLF_WALK = registerSoundEvent("bluewolf_walk");
+    public static final SoundEvent WALKING_CACTUS_DEATH = registerSoundEvent("walking_cactus_death");
 
 
 

@@ -18,6 +18,7 @@ public class ModItemGroups {
 
 
                         entries.add(ModItems.CHAOSEMERALD);
+                        entries.add(ModItems.CACTUS_LEATHER);
                         entries.add(ModItems.COLD_CRYSTAL_SHARD);
 
                         entries.add(ModBlocks.COLD_DIAMOND_ORE);
@@ -38,8 +39,8 @@ public class ModItemGroups {
                         entries.add(ModBlocks.IVA_WOOD);
                         entries.add(ModBlocks.IVA_LEAVES);
                         entries.add(ModBlocks.IVA_VINE);
-                        entries.add(ModItems.BLUE_WOLF_SPAWN_EGG);
-                        entries.add(ModItems.BLUE_FERRET_SPAWN_EGG);
+
+
 
 
 
@@ -83,6 +84,13 @@ public class ModItemGroups {
                         entries.add(ModBlocks.REDMAPLE_STAIRS_TWO);
                         entries.add(ModBlocks.REDMAPLE_PLANKS_SLAB_TWO);
 
+                    }).build());
+    public static final ItemGroup MOBS = Registry.register(Registries.ITEM_GROUP, new Identifier(AvelWinter.MOD_ID, "mobs"),
+            FabricItemGroup.builder().displayName(Text.translatable("itemgroup.mobs"))
+                    .icon(() -> new ItemStack(ModItems.BLUE_FERRET_SPAWN_EGG)).entries((displayContext, entries) -> {
+                        entries.add(ModItems.BLUE_WOLF_SPAWN_EGG);
+                        entries.add(ModItems.BLUE_FERRET_SPAWN_EGG);
+                        entries.add(ModItems.WALKING_CACTUS_SPAWN_EGG);
                     }).build());
 
     public static void registerItemGroups() {

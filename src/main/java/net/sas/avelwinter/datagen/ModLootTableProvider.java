@@ -5,6 +5,7 @@ import net.fabricmc.fabric.api.datagen.v1.provider.FabricBlockLootTableProvider;
 import net.sas.avelwinter.block.ModBlocks;
 
 
+
 public class ModLootTableProvider extends FabricBlockLootTableProvider {
     public ModLootTableProvider(FabricDataOutput dataOutput) {
         super(dataOutput);
@@ -32,5 +33,6 @@ public class ModLootTableProvider extends FabricBlockLootTableProvider {
         addDrop(ModBlocks.WILDHAZEL_PRESSURE_PLATE);
         addDrop(ModBlocks.WILDHAZEL_STAIRS);
         addDrop(ModBlocks.WILDHAZEL_SLAB, slabDrops(ModBlocks.WILDHAZEL_SLAB));
+
     }
 }

@@ -21,11 +21,15 @@ public class ModItems {
             new ChaosEmeraldItem(new FabricItemSettings()));
     public static final Item COLD_CRYSTAL_SHARD = registerItem("cold_crystal_shard",
             new Item(new FabricItemSettings()));
+    public static final Item CACTUS_LEATHER = registerItem("cactus_leather",
+            new Item(new FabricItemSettings()));
 
     public static final Item BLUE_FERRET_SPAWN_EGG = registerItem("blue_ferret_spawn_egg",
             new SpawnEggItem(ModEntities.BLUEFERRET,0x008bff, 0xb9dfff, new FabricItemSettings()));
     public static final Item BLUE_WOLF_SPAWN_EGG = registerItem("blue_wolf_spawn_egg",
             new SpawnEggItem(ModEntities.BLUEWOLF,0x8fbceb, 0x31c5f8, new FabricItemSettings()));
+    public static final Item WALKING_CACTUS_SPAWN_EGG =registerItem("walking_cactus_spawn_egg",
+            new SpawnEggItem(ModEntities.WALKING_CACTUS,0x006600,0x00CC33, new FabricItemSettings()));
 
     private static void addItemsToIngredientItemGroup(FabricItemGroupEntries entries) {
         entries.add(CHAOSEMERALD);

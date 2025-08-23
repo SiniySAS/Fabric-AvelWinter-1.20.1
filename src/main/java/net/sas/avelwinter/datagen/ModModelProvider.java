@@ -3,10 +3,7 @@ package net.sas.avelwinter.datagen;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricModelProvider;
 import net.minecraft.block.BlockState;
-import net.minecraft.data.client.BlockStateModelGenerator;
-import net.minecraft.data.client.ItemModelGenerator;
-import net.minecraft.data.client.Model;
-import net.minecraft.data.client.TexturedModel;
+import net.minecraft.data.client.*;
 import net.minecraft.util.Identifier;
 import net.sas.avelwinter.block.ModBlocks;
 import net.sas.avelwinter.item.ModItems;
@@ -48,9 +45,12 @@ public class ModModelProvider extends FabricModelProvider {
 
     @Override
     public void generateItemModels(ItemModelGenerator itemModelGenerator) {
+        itemModelGenerator.register(ModItems.CACTUS_LEATHER, Models.GENERATED);
         itemModelGenerator.register(ModItems.BLUE_FERRET_SPAWN_EGG,
                 new Model(Optional.of(new Identifier("item/template_spawn_egg")),Optional.empty()));
         itemModelGenerator.register(ModItems.BLUE_WOLF_SPAWN_EGG,
+                new Model(Optional.of(new Identifier("item/template_spawn_egg")),Optional.empty()));
+        itemModelGenerator.register(ModItems.WALKING_CACTUS_SPAWN_EGG,
                 new Model(Optional.of(new Identifier("item/template_spawn_egg")),Optional.empty()));
     }
 

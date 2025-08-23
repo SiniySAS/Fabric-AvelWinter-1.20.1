@@ -10,6 +10,7 @@ import net.minecraft.util.Identifier;
 import net.sas.avelwinter.AvelWinter;
 import net.sas.avelwinter.entity.custom.BlueFerret.BlueFerretEntity;
 import net.sas.avelwinter.entity.custom.BlueWolfEntity;
+import net.sas.avelwinter.entity.custom.WalkingCactusEntity;
 
 
 public class ModEntities {
@@ -22,4 +23,8 @@ public class ModEntities {
             new Identifier(AvelWinter.MOD_ID, "bluewolf"),
             FabricEntityTypeBuilder.create(SpawnGroup.CREATURE, BlueWolfEntity::new)
                     .dimensions(EntityDimensions.fixed(1.2f, 1.5f)).build());
+    public static final EntityType<WalkingCactusEntity> WALKING_CACTUS = Registry.register(Registries.ENTITY_TYPE,
+            new Identifier(AvelWinter.MOD_ID, "walking_cactus"),
+            FabricEntityTypeBuilder.create(SpawnGroup.CREATURE, WalkingCactusEntity::new)
+                    .dimensions(EntityDimensions.fixed(0.6f,0.5f)).build());
 }

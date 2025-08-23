@@ -3,6 +3,8 @@
   "item.avelwinter.cold_crystal_shard": "Осколок хрусталя",
   "item.avelwinter.blue_wolf_spawn_egg": "Призыв Синегривого волка",
   "item.avelwinter.blue_ferret_spawn_egg": "Призыв Синехвостого хорька",
+  "item.avelwinter.walking_cactus_spawn_egg": "Призыв Бродячего кактуса",
+  "item.avelwinter.cactus_leather": "Кожа кактуса",
 
   "entity.avelwinter.bluewolf": "Синегривый волк",
   "entity.avelwinter.blueferret": "Синехвостый хорёк",
@@ -63,6 +65,7 @@
 
   "itemgroup.wood": "Aфериум: Деревья",
   "itemgroup.test": "Афериум: Вечная зима",
+  "itemgroup.mobs": "Афериум: Существа",
 
   "sounds.avelwinter.chaos_control_cooldown": "Звук кулдауна"
 }
