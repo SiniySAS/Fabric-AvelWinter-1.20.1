@@ -92,7 +92,7 @@ public class BlueFerretEntity extends AnimalEntity implements GeoEntity {
 
     @Override
     public void registerControllers(AnimatableManager.ControllerRegistrar controllerRegistrar) {
-        controllerRegistrar.add(new AnimationController<>(this, "controller", 0,this::predicate));
+        controllerRegistrar.add(new AnimationController<>(this, "controller", 4,this::predicate));
     }
 
     private <T extends GeoAnimatable> PlayState predicate(AnimationState<T> tAnimationState) {

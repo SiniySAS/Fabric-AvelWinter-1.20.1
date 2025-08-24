@@ -26,14 +26,4 @@ public class BlueWolfModel extends GeoModel<BlueWolfEntity> {
         return new Identifier(AvelWinter.MOD_ID,"animations/bluewolf.animation.json");
     }
 
-    @Override
-    public void setCustomAnimations(BlueWolfEntity animatable, long instanceId, AnimationState<BlueWolfEntity> animationState) {
-        CoreGeoBone head = getAnimationProcessor().getBone("head");
-
-        if (head != null) {
-            EntityModelData entityData = animationState.getData(DataTickets.ENTITY_MODEL_DATA);
-            head.setRotX(entityData.headPitch() * MathHelper.RADIANS_PER_DEGREE);
-            head.setRotY(entityData.netHeadYaw() * MathHelper.RADIANS_PER_DEGREE);
-        }
-    }
 }

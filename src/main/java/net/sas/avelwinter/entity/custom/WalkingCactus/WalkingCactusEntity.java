@@ -114,7 +114,7 @@ public class WalkingCactusEntity extends AnimalEntity implements GeoEntity, Ange
 
 
     public void registerControllers(AnimatableManager.ControllerRegistrar controllerRegistrar) {
-        controllerRegistrar.add(new AnimationController<>(this, "controller", 0,this::predicate));
+        controllerRegistrar.add(new AnimationController<>(this, "controller", 4,this::predicate));
     }
 
     @Override
