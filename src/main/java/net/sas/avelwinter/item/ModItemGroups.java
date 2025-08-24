@@ -73,8 +73,6 @@ public class ModItemGroups {
                         entries.add(ModBlocks.REDMAPLE_PLANKS_TWO);
                         entries.add(ModBlocks.REDMAPLE_GRASS);
                         entries.add(ModBlocks.REDMAPLE_PETALS);
-                        entries.add(ModBlocks.REDMAPLE_FLOWER);
-                        entries.add(ModBlocks.REDMAPLE_FLOWER_LONG);
                         entries.add(ModBlocks.REDMAPLE_FENSE);
                         entries.add(ModBlocks.REDMAPLE_PLANKS_BUTTON);
                         entries.add(ModBlocks.REDMAPLE_FENSE_GATE);
@@ -83,6 +81,16 @@ public class ModItemGroups {
                         entries.add(ModBlocks.REDMAPLE_PLANKS_PRESSURE_PLATE);
                         entries.add(ModBlocks.REDMAPLE_STAIRS_TWO);
                         entries.add(ModBlocks.REDMAPLE_PLANKS_SLAB_TWO);
+                        entries.add(ModBlocks.REDMAPLE_FLOWER);
+                        entries.add(ModBlocks.REDMAPLE_FLOWER_LONG);
+                        entries.add(ModBlocks.CACTUS_FLOWER_1);
+                        entries.add(ModBlocks.CACTUS_FLOWER_2);
+                        entries.add(ModBlocks.CACTUS_FLOWER_3);
+                        entries.add(ModBlocks.CACTUS_FLOWER_4);
+                        entries.add(ModBlocks.DESERT_FLOWER_1);
+                        entries.add(ModBlocks.DESERT_FLOWER_2);
+                        entries.add(ModBlocks.DESERT_FLOWER_3);
+                        entries.add(ModBlocks.DESERT_FLOWER_4);
 
                     }).build());
     public static final ItemGroup MOBS = Registry.register(Registries.ITEM_GROUP, new Identifier(AvelWinter.MOD_ID, "mobs"),

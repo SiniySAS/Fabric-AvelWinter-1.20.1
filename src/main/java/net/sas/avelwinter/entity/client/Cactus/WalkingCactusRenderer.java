@@ -3,7 +3,7 @@ package net.sas.avelwinter.entity.client.Cactus;
 import net.minecraft.client.render.entity.EntityRendererFactory;
 import net.minecraft.util.Identifier;
 import net.sas.avelwinter.AvelWinter;
-import net.sas.avelwinter.entity.custom.WalkingCactusEntity;
+import net.sas.avelwinter.entity.custom.WalkingCactus.WalkingCactusEntity;
 import software.bernie.geckolib.renderer.GeoEntityRenderer;
 
 public class WalkingCactusRenderer extends GeoEntityRenderer <WalkingCactusEntity> {

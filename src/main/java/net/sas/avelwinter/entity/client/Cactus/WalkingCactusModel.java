@@ -2,7 +2,7 @@ package net.sas.avelwinter.entity.client.Cactus;
 
 import net.minecraft.util.Identifier;
 import net.sas.avelwinter.AvelWinter;
-import net.sas.avelwinter.entity.custom.WalkingCactusEntity;
+import net.sas.avelwinter.entity.custom.WalkingCactus.WalkingCactusEntity;
 import software.bernie.geckolib.model.GeoModel;
 
 public class WalkingCactusModel extends GeoModel<WalkingCactusEntity> {

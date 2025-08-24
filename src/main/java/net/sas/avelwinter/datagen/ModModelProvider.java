@@ -18,6 +18,10 @@ public class ModModelProvider extends FabricModelProvider {
     @Override
     public void generateBlockStateModels(BlockStateModelGenerator blockStateModelGenerator) {
         blockStateModelGenerator.registerFlowerPotPlant(ModBlocks.REDMAPLE_FLOWER, ModBlocks.POTTED_REDMAPLE_FLOWER, BlockStateModelGenerator.TintType.NOT_TINTED);
+        blockStateModelGenerator.registerFlowerPotPlant(ModBlocks.CACTUS_FLOWER_1, ModBlocks.POTTED_CACTUS_FLOWER_1, BlockStateModelGenerator.TintType.NOT_TINTED);
+        blockStateModelGenerator.registerFlowerPotPlant(ModBlocks.CACTUS_FLOWER_2, ModBlocks.POTTED_CACTUS_FLOWER_2, BlockStateModelGenerator.TintType.NOT_TINTED);
+        blockStateModelGenerator.registerFlowerPotPlant(ModBlocks.CACTUS_FLOWER_3, ModBlocks.POTTED_CACTUS_FLOWER_3, BlockStateModelGenerator.TintType.NOT_TINTED);
+        blockStateModelGenerator.registerFlowerPotPlant(ModBlocks.CACTUS_FLOWER_4, ModBlocks.POTTED_CACTUS_FLOWER_4, BlockStateModelGenerator.TintType.NOT_TINTED);
         blockStateModelGenerator.registerLog(ModBlocks.REDMAPLE_LOG).log(ModBlocks.REDMAPLE_LOG).wood(ModBlocks.REDMAPLE_WOOD);
         blockStateModelGenerator.registerLog(ModBlocks.WILDHAZEL_LOG).wood(ModBlocks.WILDHAZEL_WOOD);
 

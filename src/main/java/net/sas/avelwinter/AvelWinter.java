@@ -9,7 +9,7 @@ import net.sas.avelwinter.entity.ModEntities;
 import net.sas.avelwinter.entity.custom.BlueFerret.BlueFerretEntity;
 
 import net.sas.avelwinter.entity.custom.BlueWolfEntity;
-import net.sas.avelwinter.entity.custom.WalkingCactusEntity;
+import net.sas.avelwinter.entity.custom.WalkingCactus.WalkingCactusEntity;
 import net.sas.avelwinter.item.ModItemGroups;
 import net.sas.avelwinter.item.ModItems;
 import net.sas.avelwinter.sound.ModSounds;

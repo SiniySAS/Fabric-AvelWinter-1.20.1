@@ -5,7 +5,6 @@ import net.fabricmc.fabric.api.object.builder.v1.block.FabricBlockSettings;
 import net.minecraft.block.*;
 import net.minecraft.block.enums.Instrument;
 import net.minecraft.block.piston.PistonBehavior;
-import net.minecraft.entity.effect.StatusEffect;
 import net.minecraft.entity.effect.StatusEffects;
 import net.minecraft.item.BlockItem;
 import net.minecraft.item.Item;
@@ -15,6 +14,8 @@ import net.minecraft.sound.BlockSoundGroup;
 import net.minecraft.util.Identifier;
 import net.minecraft.util.math.intprovider.UniformIntProvider;
 import net.sas.avelwinter.AvelWinter;
+import net.sas.avelwinter.block.custom.DesertPlants;
+import net.sas.avelwinter.block.custom.DesertPlantsTall;
 import net.sas.avelwinter.block.custom.Grass_Block_Maplebiom;
 import net.sas.avelwinter.item.custom.Icicle;
 import net.sas.avelwinter.item.custom.Snow_Vines;
@@ -42,8 +43,18 @@ public class ModBlocks {
             new ButtonBlock(FabricBlockSettings.copyOf(Blocks.OAK_BUTTON), BlockSetType.IRON, 10, true));
     public static final Block REDMAPLE_PLANKS_PRESSURE_PLATE = registerBlock("redmaple_planks_pressure_plate",
             new PressurePlateBlock(PressurePlateBlock.ActivationRule.EVERYTHING,FabricBlockSettings.copyOf(Blocks.OAK_PRESSURE_PLATE), BlockSetType.IRON));
+
     public static final Block REDMAPLE_FLOWER_LONG = registerBlock("redmaple_flower_long",
-            new TallFlowerBlock(FabricBlockSettings.copyOf(Blocks.LILAC)));
+            new TallFlowerBlock(FabricBlockSettings.copyOf(Blocks.ALLIUM)));
+    public static final Block DESERT_FLOWER_1 = registerBlock("desert_flower_1",
+            new DesertPlantsTall(FabricBlockSettings.copyOf(Blocks.DEAD_BUSH)));
+    public static final Block DESERT_FLOWER_2 = registerBlock("desert_flower_2",
+            new DesertPlantsTall(FabricBlockSettings.copyOf(Blocks.DEAD_BUSH)));
+    public static final Block DESERT_FLOWER_3 = registerBlock("desert_flower_3",
+            new DesertPlantsTall(FabricBlockSettings.copyOf(Blocks.DEAD_BUSH)));
+    public static final Block DESERT_FLOWER_4 = registerBlock("desert_flower_4",
+            new DesertPlantsTall(FabricBlockSettings.copyOf(Blocks.DEAD_BUSH)));
+
     public static final Block REDMAPLE_FENSE = registerBlock("redmaple_fense",
             new FenceBlock(FabricBlockSettings.copyOf(Blocks.OAK_FENCE)));
     public static final Block REDMAPLE_FENSE_GATE = registerBlock("redmaple_fense_gate",
@@ -52,6 +63,24 @@ public class ModBlocks {
             new FlowerBlock(StatusEffects.HEALTH_BOOST, 10, FabricBlockSettings.copyOf(Blocks.ALLIUM)));
     public static final Block POTTED_REDMAPLE_FLOWER = registerBlock("potted_redmaple_flower",
             new FlowerPotBlock(REDMAPLE_FLOWER, FabricBlockSettings.copyOf(Blocks.POTTED_ALLIUM).nonOpaque()));
+
+    public static final Block CACTUS_FLOWER_1 = registerBlock("cactus_flower_1",
+            new DesertPlants(StatusEffects.INSTANT_DAMAGE, 1,FabricBlockSettings.copyOf(Blocks.OXEYE_DAISY)));
+    public static final Block POTTED_CACTUS_FLOWER_1 = registerBlock("potted_cactus_flower_1",
+            new FlowerPotBlock(CACTUS_FLOWER_1, FabricBlockSettings.copyOf(Blocks.POTTED_OXEYE_DAISY).nonOpaque()));
+    public static final Block CACTUS_FLOWER_2 = registerBlock("cactus_flower_2",
+            new DesertPlants(StatusEffects.INSTANT_DAMAGE, 1,FabricBlockSettings.copyOf(Blocks.OXEYE_DAISY)));
+    public static final Block POTTED_CACTUS_FLOWER_2 = registerBlock("potted_cactus_flower_2",
+            new FlowerPotBlock(CACTUS_FLOWER_2, FabricBlockSettings.copyOf(Blocks.POTTED_OXEYE_DAISY).nonOpaque()));
+    public static final Block CACTUS_FLOWER_3 = registerBlock("cactus_flower_3",
+            new DesertPlants(StatusEffects.INSTANT_DAMAGE, 1,FabricBlockSettings.copyOf(Blocks.OXEYE_DAISY)));
+    public static final Block POTTED_CACTUS_FLOWER_3 = registerBlock("potted_cactus_flower_3",
+            new FlowerPotBlock(CACTUS_FLOWER_3, FabricBlockSettings.copyOf(Blocks.POTTED_OXEYE_DAISY).nonOpaque()));
+    public static final Block CACTUS_FLOWER_4 = registerBlock("cactus_flower_4",
+            new DesertPlants(StatusEffects.INSTANT_DAMAGE, 1,FabricBlockSettings.copyOf(Blocks.OXEYE_DAISY)));
+    public static final Block POTTED_CACTUS_FLOWER_4 = registerBlock("potted_cactus_flower_4",
+            new FlowerPotBlock(CACTUS_FLOWER_4, FabricBlockSettings.copyOf(Blocks.POTTED_OXEYE_DAISY).nonOpaque()));
+
     public static final Block REDMAPLE_PETALS = registerBlock("redmaple_petals",
             new FlowerbedBlock(FabricBlockSettings.copyOf(Blocks.PINK_PETALS)));
     public static final Block REDMAPLE_GRASS = registerBlock("redmaple_grass",

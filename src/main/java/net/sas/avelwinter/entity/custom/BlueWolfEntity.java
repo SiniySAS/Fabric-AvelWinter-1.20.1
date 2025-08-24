@@ -1,5 +1,6 @@
 package net.sas.avelwinter.entity.custom;
 
+import net.minecraft.block.BlockState;
 import net.minecraft.entity.EntityType;
 import net.minecraft.entity.ai.goal.*;
 import net.minecraft.entity.attribute.DefaultAttributeContainer;
@@ -12,6 +13,7 @@ import net.minecraft.entity.passive.PassiveEntity;
 import net.minecraft.entity.player.PlayerEntity;
 import net.minecraft.server.world.ServerWorld;
 import net.minecraft.sound.SoundEvent;
+import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.World;
 import net.sas.avelwinter.sound.ModSounds;
 import org.jetbrains.annotations.Nullable;
@@ -60,6 +62,11 @@ public class BlueWolfEntity extends AnimalEntity implements GeoEntity {
     @Override
     protected @Nullable SoundEvent getAmbientSound() {
         return ModSounds.BLUEWOLF_CLOSE;
+    }
+
+    @Override
+    protected void playStepSound(BlockPos pos, BlockState state) {
+        this.playSound(ModSounds.BLUEWOLF_WALK, 0.15F, 1.0F);
     }
 
     private <T extends GeoAnimatable> PlayState predicate(AnimationState<T> tAnimationState) {

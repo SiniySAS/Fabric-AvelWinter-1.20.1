@@ -10,7 +10,7 @@ import net.minecraft.util.Identifier;
 import net.sas.avelwinter.AvelWinter;
 import net.sas.avelwinter.entity.custom.BlueFerret.BlueFerretEntity;
 import net.sas.avelwinter.entity.custom.BlueWolfEntity;
-import net.sas.avelwinter.entity.custom.WalkingCactusEntity;
+import net.sas.avelwinter.entity.custom.WalkingCactus.WalkingCactusEntity;
 
 
 public class ModEntities {

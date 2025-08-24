@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=lower": {
+      "model": "avelwinter:block/desert_flower_4_bot"
+    },
+    "half=upper": {
+      "model": "avelwinter:block/desert_flower_4_top"
+    }
+  }
+}

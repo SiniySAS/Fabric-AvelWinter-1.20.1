@@ -18,6 +18,7 @@ public class ModBlockTagProvider extends FabricTagProvider.BlockTagProvider {
     protected void configure(RegistryWrapper.WrapperLookup arg) {
         getOrCreateTagBuilder(ModTags.Blocks.AVEL_FLOWERS)
                 .add(ModBlocks.REDMAPLE_FLOWER);
+
         getOrCreateTagBuilder(BlockTags.FENCES)
                 .add(ModBlocks.REDMAPLE_FENSE)
                 .add(ModBlocks.WILDHAZEL_FENSE);
