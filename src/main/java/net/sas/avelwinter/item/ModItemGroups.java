@@ -99,6 +99,7 @@ public class ModItemGroups {
                         entries.add(ModItems.BLUE_WOLF_SPAWN_EGG);
                         entries.add(ModItems.BLUE_FERRET_SPAWN_EGG);
                         entries.add(ModItems.WALKING_CACTUS_SPAWN_EGG);
+                        entries.add(ModItems.CACTUS_DOG_SPAWN_EGG);
                     }).build());
 
     public static void registerItemGroups() {

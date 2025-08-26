@@ -9,6 +9,8 @@ import net.sas.avelwinter.entity.ModEntities;
 import net.sas.avelwinter.entity.custom.BlueFerret.BlueFerretEntity;
 
 import net.sas.avelwinter.entity.custom.BlueWolfEntity;
+import net.sas.avelwinter.entity.custom.CactusDog.CactusDogEntity;
+import net.sas.avelwinter.entity.custom.CactusDogPappyEntity;
 import net.sas.avelwinter.entity.custom.WalkingCactus.WalkingCactusEntity;
 import net.sas.avelwinter.item.ModItemGroups;
 import net.sas.avelwinter.item.ModItems;
@@ -33,5 +35,7 @@ public class AvelWinter implements ModInitializer {
 		FabricDefaultAttributeRegistry.register(ModEntities.BLUEFERRET, BlueFerretEntity.setAttributes());
 		FabricDefaultAttributeRegistry.register(ModEntities.BLUEWOLF, BlueWolfEntity.setAttributes());
 		FabricDefaultAttributeRegistry.register(ModEntities.WALKING_CACTUS, WalkingCactusEntity.setAttributes());
+		FabricDefaultAttributeRegistry.register(ModEntities.CACTUS_DOG, CactusDogEntity.setAttributes());
+		FabricDefaultAttributeRegistry.register(ModEntities.CACTUS_PAPPY_DOG, CactusDogPappyEntity.setAttributes());
 	}
 }

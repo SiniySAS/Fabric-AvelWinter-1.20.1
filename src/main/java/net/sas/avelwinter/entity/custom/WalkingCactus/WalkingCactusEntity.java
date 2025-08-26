@@ -65,13 +65,14 @@ public class WalkingCactusEntity extends AnimalEntity implements GeoEntity, Ange
     @Override
     protected void initDataTracker() {
         super.initDataTracker();
-        this.dataTracker.startTracking(ANGER_TIME, 0);
+        this.dataTracker.startTracking(ANGER_TIME, 10);
     }
     @Override
     public void readCustomDataFromNbt(NbtCompound nbt) {
         super.readCustomDataFromNbt(nbt);
         this.readAngerFromNbt(this.getWorld(), nbt);
     }
+
 
 
     @Override

@@ -8,6 +8,8 @@ import net.sas.avelwinter.entity.ModEntities;
 import net.sas.avelwinter.entity.client.BlueFerret.BlueFerretRenderer;
 import net.sas.avelwinter.entity.client.BlueWolf.BlueWolfRenderer;
 import net.sas.avelwinter.entity.client.Cactus.WalkingCactusRenderer;
+import net.sas.avelwinter.entity.client.CactusDog.CactusDogRenderer;
+import net.sas.avelwinter.entity.client.CactusDogPappy.CactusDogPappyRenderer;
 
 
 import static net.sas.avelwinter.block.ModBlocks.*;
@@ -21,10 +23,12 @@ public class AvelWinterClient implements ClientModInitializer {
                 DESERT_FLOWER_1, DESERT_FLOWER_2,DESERT_FLOWER_3,DESERT_FLOWER_4);
 
 
-
+        EntityRendererRegistry.register(ModEntities.CACTUS_PAPPY_DOG, CactusDogPappyRenderer::new);
+        EntityRendererRegistry.register(ModEntities.CACTUS_DOG, CactusDogRenderer::new);
         EntityRendererRegistry.register(ModEntities.BLUEFERRET, BlueFerretRenderer::new);
         EntityRendererRegistry.register(ModEntities.BLUEWOLF, BlueWolfRenderer::new);
         EntityRendererRegistry.register(ModEntities.WALKING_CACTUS, WalkingCactusRenderer::new);
+
 
     }
 }

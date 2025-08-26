@@ -30,6 +30,8 @@ public class ModItems {
             new SpawnEggItem(ModEntities.BLUEWOLF,0x8fbceb, 0x31c5f8, new FabricItemSettings()));
     public static final Item WALKING_CACTUS_SPAWN_EGG =registerItem("walking_cactus_spawn_egg",
             new SpawnEggItem(ModEntities.WALKING_CACTUS,0x006600,0x00CC33, new FabricItemSettings()));
+    public static final Item CACTUS_DOG_SPAWN_EGG =registerItem("cactus_dog_spawn_egg",
+            new SpawnEggItem(ModEntities.CACTUS_DOG,0x006633,0xFF3300, new FabricItemSettings()));
 
     private static void addItemsToIngredientItemGroup(FabricItemGroupEntries entries) {
         entries.add(CHAOSEMERALD);

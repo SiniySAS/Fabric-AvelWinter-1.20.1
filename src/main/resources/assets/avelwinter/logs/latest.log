@@ -1,5 +1,5 @@
-[05:57:00] [main/INFO] (FabricLoader/GameProvider) Loading Minecraft 1.20.1 with Fabric Loader 0.16.14
-[05:57:01] [main/INFO] (FabricLoader) Loading 61 mods:
+[20:32:04] [main/INFO] (FabricLoader/GameProvider) Loading Minecraft 1.20.1 with Fabric Loader 0.16.14
+[20:32:04] [main/INFO] (FabricLoader) Loading 61 mods:
 	- avelwinter 1.0.0
 	- customportalapi 0.0.1-beta65-1.20
 	- fabric-api 0.92.6+1.20.1
@@ -61,19 +61,19 @@
 	- java 17
 	- minecraft 1.20.1
 	- mixinextras 0.4.1
-[05:57:01] [main/INFO] (FabricLoader/Mixin) SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/C:/Users/Anton/.gradle/caches/modules-2/files-2.1/net.fabricmc/sponge-mixin/0.15.4+mixin.0.8.7/6a12aacc794f1078458433116e9ed42c1cc98096/sponge-mixin-0.15.4+mixin.0.8.7.jar Service=Knot/Fabric Env=CLIENT
-[05:57:01] [main/INFO] (FabricLoader/Mixin) Loaded Fabric development mappings for mixin remapper!
-[05:57:01] [main/INFO] (FabricLoader/Mixin) Compatibility level set to JAVA_16
-[05:57:01] [main/INFO] (FabricLoader/Mixin) Compatibility level set to JAVA_17
-[05:57:01] [main/WARN] (FabricLoader/Mixin) Error loading class: me/jellysquid/mods/sodium/client/model/quad/blender/LinearColorBlender (java.lang.ClassNotFoundException: me/jellysquid/mods/sodium/client/model/quad/blender/LinearColorBlender)
-[05:57:02] [main/INFO] (FabricLoader/MixinExtras|Service) Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.4.1).
-[05:57:02] [main/WARN] (PerfDataUtil) Failed to add PDH Counter: \Paging File(_Total)\% Usage, Error code: 0xC0000BB8
-[05:57:02] [main/WARN] (PerfCounterQueryHandler) Failed to add counter for PDH counter: \Paging File(_Total)\% Usage
-[05:57:02] [main/WARN] (PerfCounterQuery) Disabling further attempts to query Paging File.
-[05:57:03] [main/WARN] (WmiQueryHandler) COM exception: Invalid Query: SELECT PERCENTUSAGE FROM Win32_PerfRawData_PerfOS_PagingFile
-[05:57:05] [Datafixer Bootstrap/INFO] (Minecraft) 188 Datafixer optimizations took 77 milliseconds
-[05:57:06] [Render thread/INFO] (Minecraft) Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
-[05:57:07] [Render thread/ERROR] (Minecraft) Failed to verify authentication
+[20:32:04] [main/INFO] (FabricLoader/Mixin) SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/C:/Users/Anton/.gradle/caches/modules-2/files-2.1/net.fabricmc/sponge-mixin/0.15.4+mixin.0.8.7/6a12aacc794f1078458433116e9ed42c1cc98096/sponge-mixin-0.15.4+mixin.0.8.7.jar Service=Knot/Fabric Env=CLIENT
+[20:32:04] [main/INFO] (FabricLoader/Mixin) Loaded Fabric development mappings for mixin remapper!
+[20:32:05] [main/INFO] (FabricLoader/Mixin) Compatibility level set to JAVA_16
+[20:32:05] [main/INFO] (FabricLoader/Mixin) Compatibility level set to JAVA_17
+[20:32:05] [main/WARN] (FabricLoader/Mixin) Error loading class: me/jellysquid/mods/sodium/client/model/quad/blender/LinearColorBlender (java.lang.ClassNotFoundException: me/jellysquid/mods/sodium/client/model/quad/blender/LinearColorBlender)
+[20:32:05] [main/INFO] (FabricLoader/MixinExtras|Service) Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.4.1).
+[20:32:06] [main/WARN] (PerfDataUtil) Failed to add PDH Counter: \Paging File(_Total)\% Usage, Error code: 0xC0000BB8
+[20:32:06] [main/WARN] (PerfCounterQueryHandler) Failed to add counter for PDH counter: \Paging File(_Total)\% Usage
+[20:32:06] [main/WARN] (PerfCounterQuery) Disabling further attempts to query Paging File.
+[20:32:07] [main/WARN] (WmiQueryHandler) COM exception: Invalid Query: SELECT PERCENTUSAGE FROM Win32_PerfRawData_PerfOS_PagingFile
+[20:32:09] [Datafixer Bootstrap/INFO] (Minecraft) 188 Datafixer optimizations took 88 milliseconds
+[20:32:11] [Render thread/INFO] (Minecraft) Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[20:32:11] [Render thread/ERROR] (Minecraft) Failed to verify authentication
 com.mojang.authlib.exceptions.InvalidCredentialsException: Status: 401
 	at com.mojang.authlib.exceptions.MinecraftClientHttpException.toAuthenticationException(MinecraftClientHttpException.java:56) ~[authlib-4.0.43.jar:?]
 	at com.mojang.authlib.yggdrasil.YggdrasilUserApiService.fetchProperties(YggdrasilUserApiService.java:156) ~[authlib-4.0.43.jar:?]
@@ -91,22 +91,22 @@ Caused by: com.mojang.authlib.exceptions.MinecraftClientHttpException: Status: 4
 	at com.mojang.authlib.minecraft.client.MinecraftClient.get(MinecraftClient.java:48) ~[authlib-4.0.43.jar:?]
 	at com.mojang.authlib.yggdrasil.YggdrasilUserApiService.fetchProperties(YggdrasilUserApiService.java:129) ~[authlib-4.0.43.jar:?]
 	... 9 more
-[05:57:07] [Render thread/INFO] (Minecraft) Setting user: Player12
-[05:57:07] [Render thread/INFO] (avelwinter) Register Item Groups foravelwinter
-[05:57:07] [Render thread/INFO] (avelwinter) Registring Mod Items Foravelwinter
-[05:57:07] [Render thread/INFO] (avelwinter) Registering ModBlocks for avelwinter
-[05:57:07] [Render thread/INFO] (avelwinter) Registering Sounds for avelwinter
-[05:57:07] [Render thread/INFO] (Indigo) [Indigo] Registering Indigo renderer!
-[05:57:08] [Render thread/INFO] (FabricDataGenHelper) Running data generator for avelwinter
-[05:57:08] [Render thread/INFO] (Minecraft) Starting provider: Avel Winter/Tags for minecraft:block
-[05:57:08] [Render thread/INFO] (Minecraft) Avel Winter/Tags for minecraft:block finished after 148 ms
-[05:57:08] [Render thread/INFO] (Minecraft) Starting provider: Avel Winter/Tags for minecraft:item
-[05:57:08] [Render thread/INFO] (Minecraft) Avel Winter/Tags for minecraft:item finished after 0 ms
-[05:57:08] [Render thread/INFO] (Minecraft) Starting provider: Avel Winter/Model Definitions
-[05:57:08] [Render thread/INFO] (Minecraft) Avel Winter/Model Definitions finished after 44 ms
-[05:57:08] [Render thread/INFO] (Minecraft) Starting provider: Avel Winter/Recipes
-[05:57:08] [Render thread/INFO] (Minecraft) Avel Winter/Recipes finished after 0 ms
-[05:57:08] [Render thread/INFO] (Minecraft) Starting provider: Avel Winter/Block Loot Tables
-[05:57:08] [Render thread/INFO] (Minecraft) Avel Winter/Block Loot Tables finished after 29 ms
-[05:57:08] [Render thread/INFO] (Minecraft) All providers took: 224 ms
-[05:57:08] [Render thread/INFO] (Minecraft) Caching: total files: 156, old count: 155, new count: 157, removed stale: 0, written: 2
+[20:32:11] [Render thread/INFO] (Minecraft) Setting user: Player351
+[20:32:11] [Render thread/INFO] (avelwinter) Register Item Groups foravelwinter
+[20:32:11] [Render thread/INFO] (avelwinter) Registring Mod Items Foravelwinter
+[20:32:11] [Render thread/INFO] (avelwinter) Registering ModBlocks for avelwinter
+[20:32:11] [Render thread/INFO] (avelwinter) Registering Sounds for avelwinter
+[20:32:11] [Render thread/INFO] (Indigo) [Indigo] Registering Indigo renderer!
+[20:32:12] [Render thread/INFO] (FabricDataGenHelper) Running data generator for avelwinter
+[20:32:12] [Render thread/INFO] (Minecraft) Starting provider: Avel Winter/Tags for minecraft:block
+[20:32:12] [Render thread/INFO] (Minecraft) Avel Winter/Tags for minecraft:block finished after 161 ms
+[20:32:12] [Render thread/INFO] (Minecraft) Starting provider: Avel Winter/Tags for minecraft:item
+[20:32:12] [Render thread/INFO] (Minecraft) Avel Winter/Tags for minecraft:item finished after 0 ms
+[20:32:12] [Render thread/INFO] (Minecraft) Starting provider: Avel Winter/Model Definitions
+[20:32:12] [Render thread/INFO] (Minecraft) Avel Winter/Model Definitions finished after 49 ms
+[20:32:12] [Render thread/INFO] (Minecraft) Starting provider: Avel Winter/Recipes
+[20:32:12] [Render thread/INFO] (Minecraft) Avel Winter/Recipes finished after 1 ms
+[20:32:12] [Render thread/INFO] (Minecraft) Starting provider: Avel Winter/Block Loot Tables
+[20:32:12] [Render thread/INFO] (Minecraft) Avel Winter/Block Loot Tables finished after 37 ms
+[20:32:12] [Render thread/INFO] (Minecraft) All providers took: 251 ms
+[20:32:12] [Render thread/INFO] (Minecraft) Caching: total files: 156, old count: 156, new count: 157, removed stale: 0, written: 0

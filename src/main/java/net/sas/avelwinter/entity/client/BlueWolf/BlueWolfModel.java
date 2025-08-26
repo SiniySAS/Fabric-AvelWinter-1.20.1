@@ -1,14 +1,9 @@
 package net.sas.avelwinter.entity.client.BlueWolf;
 
 import net.minecraft.util.Identifier;
-import net.minecraft.util.math.MathHelper;
 import net.sas.avelwinter.AvelWinter;
 import net.sas.avelwinter.entity.custom.BlueWolfEntity;
-import software.bernie.geckolib.constant.DataTickets;
-import software.bernie.geckolib.core.animatable.model.CoreGeoBone;
-import software.bernie.geckolib.core.animation.AnimationState;
 import software.bernie.geckolib.model.GeoModel;
-import software.bernie.geckolib.model.data.EntityModelData;
 
 public class BlueWolfModel extends GeoModel<BlueWolfEntity> {
     @Override

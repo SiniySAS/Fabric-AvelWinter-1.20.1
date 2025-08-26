@@ -56,6 +56,8 @@ public class ModModelProvider extends FabricModelProvider {
                 new Model(Optional.of(new Identifier("item/template_spawn_egg")),Optional.empty()));
         itemModelGenerator.register(ModItems.WALKING_CACTUS_SPAWN_EGG,
                 new Model(Optional.of(new Identifier("item/template_spawn_egg")),Optional.empty()));
+        itemModelGenerator.register(ModItems.CACTUS_DOG_SPAWN_EGG,
+                new Model(Optional.of(new Identifier("item/template_spawn_egg")),Optional.empty()));
     }
 
 }

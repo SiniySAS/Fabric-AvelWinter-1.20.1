@@ -10,6 +10,8 @@ import net.minecraft.util.Identifier;
 import net.sas.avelwinter.AvelWinter;
 import net.sas.avelwinter.entity.custom.BlueFerret.BlueFerretEntity;
 import net.sas.avelwinter.entity.custom.BlueWolfEntity;
+import net.sas.avelwinter.entity.custom.CactusDog.CactusDogEntity;
+import net.sas.avelwinter.entity.custom.CactusDogPappyEntity;
 import net.sas.avelwinter.entity.custom.WalkingCactus.WalkingCactusEntity;
 
 
@@ -26,5 +28,13 @@ public class ModEntities {
     public static final EntityType<WalkingCactusEntity> WALKING_CACTUS = Registry.register(Registries.ENTITY_TYPE,
             new Identifier(AvelWinter.MOD_ID, "walking_cactus"),
             FabricEntityTypeBuilder.create(SpawnGroup.CREATURE, WalkingCactusEntity::new)
-                    .dimensions(EntityDimensions.fixed(0.6f,0.5f)).build());
+                    .dimensions(EntityDimensions.fixed(1.0f,1.2f)).build());
+    public static final EntityType<CactusDogEntity> CACTUS_DOG = Registry.register(Registries.ENTITY_TYPE,
+            new Identifier(AvelWinter.MOD_ID, "cactus_dog"),
+            FabricEntityTypeBuilder.create(SpawnGroup.CREATURE, CactusDogEntity::new)
+                    .dimensions(EntityDimensions.fixed(0.8f,1.15f)).build());
+    public static final EntityType<CactusDogPappyEntity> CACTUS_PAPPY_DOG = Registry.register(Registries.ENTITY_TYPE,
+            new Identifier(AvelWinter.MOD_ID, "cactus_dog_pappy"),
+            FabricEntityTypeBuilder.create(SpawnGroup.CREATURE, CactusDogPappyEntity::new)
+                    .dimensions(EntityDimensions.fixed(0.8f,1.15f)).build());
 }

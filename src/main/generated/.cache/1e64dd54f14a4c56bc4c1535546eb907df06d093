@@ -1,4 +1,4 @@
-// 1.20.1	2025-08-24T05:57:08.3186638	Avel Winter/Model Definitions
+// 1.20.1	2025-08-26T20:32:12.5378431	Avel Winter/Model Definitions
 ded30573c395bce8d424117b2d6dae420d91e5f5 assets\avelwinter\models\block\redmaple_planks_slab_two.json
 464fcad0f0dce1229569116194c2b96fddd284a6 assets\avelwinter\models\block\wildhazel_button.json
 0a5b1daa31d71a93846081521aa075ce91e2626d assets\avelwinter\blockstates\redmaple_planks_two.json
@@ -36,8 +36,8 @@ e6591001a8d2b5e8d13b9d6a176425180f2793f0 assets\avelwinter\blockstates\redmaple_
 2c0b8aeac7e7a35ff0b51b3450e55ca3e2d736ad assets\avelwinter\models\item\wildhazel_button.json
 ec6407d04e4fe8ecf977afc6907dcd077deec363 assets\avelwinter\models\block\redmaple_wood.json
 abe99f04c0358706b45952d96585927ba5fdf8e3 assets\avelwinter\models\block\potted_cactus_flower_3.json
-c97a75df25b03001de3bea6b95f19199dc04147f assets\avelwinter\models\block\redmaple_fense_inventory.json
 cbba6e4d2409304e4506e986e71fe7707627cb13 assets\avelwinter\models\item\cactus_flower_3.json
+c97a75df25b03001de3bea6b95f19199dc04147f assets\avelwinter\models\block\redmaple_fense_inventory.json
 435ca9b6f08446e19c371064cb2664fcfc1a448b assets\avelwinter\models\item\redmaple_flower.json
 97d5816cb3d05bdfda863d649d877e80f8525166 assets\avelwinter\models\item\potted_cactus_flower_1.json
 6623b5d26271cc521a3437140d5bc8e3b4b42149 assets\avelwinter\models\block\potted_redmaple_flower.json
@@ -101,6 +101,7 @@ eb9ca42cb85c0ec8cee906bc5364810c66372b98 assets\avelwinter\models\block\wildhaze
 085aaa1e1e7817aaa2d570edd0a7ebfe14526879 assets\avelwinter\models\item\redmaple_planks_slab.json
 69b1f1ba0cb11d55e0f6a7423f6de0285f4c55ac assets\avelwinter\models\block\wildhazel_stairs_inner.json
 63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets\avelwinter\models\item\blue_ferret_spawn_egg.json
+63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets\avelwinter\models\item\cactus_dog_spawn_egg.json
 ad518baffe0fe7d086323eb3b216861fb7dc599c assets\avelwinter\models\block\redmaple_fense_gate_open.json
 6a0065057bbca2605bfd659ff5925af141ab0025 assets\avelwinter\models\block\cactus_flower_3.json
 e8609ca1c6d8da0b53e256c191aef8d179c8fbf1 assets\avelwinter\models\block\redmaple_planks_slab.json
@@ -117,5 +118,5 @@ d98b565819774621ec8e90b9658c1122461505d6 assets\avelwinter\models\block\redmaple
 517cca8ca1e3445695bd0299b975649e75c12968 assets\avelwinter\models\block\redmaple_planks_two.json
 e6c6797356e0cd9c5bf9cde1063fee0b1c718231 assets\avelwinter\blockstates\wildhazel_pressure_plate.json
 557ccca9153ceb508c8a341bbff4a7965e06ade1 assets\avelwinter\models\block\redmaple_stairs_two_inner.json
-64f8d09d6345d41919d246e9ad1b9f700de68cb8 assets\avelwinter\models\item\cactus_leather.json
 5c9fd0b8f04b6ba2bc5caacdfef00fc310637c33 assets\avelwinter\models\item\potted_cactus_flower_2.json
+64f8d09d6345d41919d246e9ad1b9f700de68cb8 assets\avelwinter\models\item\cactus_leather.json
