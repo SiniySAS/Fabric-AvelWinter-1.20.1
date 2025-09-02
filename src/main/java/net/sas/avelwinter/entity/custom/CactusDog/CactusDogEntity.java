@@ -127,7 +127,7 @@ public class CactusDogEntity extends TameableEntity implements GeoEntity, Angera
     protected void updatePostDeath() {
         ++this.deathTime;
         if (this.deathTime == 40) {
-            this.remove(WalkingCactusEntity.RemovalReason.KILLED);
+            this.remove(CactusDogEntity.RemovalReason.KILLED);
             this.dropXp();
 
         }

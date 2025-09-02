@@ -23,6 +23,7 @@ public class AvelWinterClient implements ClientModInitializer {
                 DESERT_FLOWER_1, DESERT_FLOWER_2,DESERT_FLOWER_3,DESERT_FLOWER_4);
 
 
+
         EntityRendererRegistry.register(ModEntities.CACTUS_PAPPY_DOG, CactusDogPappyRenderer::new);
         EntityRendererRegistry.register(ModEntities.CACTUS_DOG, CactusDogRenderer::new);
         EntityRendererRegistry.register(ModEntities.BLUEFERRET, BlueFerretRenderer::new);
