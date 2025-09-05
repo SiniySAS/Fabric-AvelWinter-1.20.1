@@ -28,7 +28,7 @@ public class ModEntities {
     public static final EntityType<WalkingCactusEntity> WALKING_CACTUS = Registry.register(Registries.ENTITY_TYPE,
             new Identifier(AvelWinter.MOD_ID, "walking_cactus"),
             FabricEntityTypeBuilder.create(SpawnGroup.CREATURE, WalkingCactusEntity::new)
-                    .dimensions(EntityDimensions.fixed(1.0f,1.2f)).build());
+                    .dimensions(EntityDimensions.fixed(1.0f,1.5f)).build());
     public static final EntityType<CactusDogEntity> CACTUS_DOG = Registry.register(Registries.ENTITY_TYPE,
             new Identifier(AvelWinter.MOD_ID, "cactus_dog"),
             FabricEntityTypeBuilder.create(SpawnGroup.CREATURE, CactusDogEntity::new)

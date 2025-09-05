@@ -1,37 +1,33 @@
 package net.sas.avelwinter.entity.custom.WalkingCactus;
 
-import net.minecraft.block.*;
-import net.minecraft.enchantment.EnchantmentHelper;
-import net.minecraft.enchantment.Enchantments;
+
 import net.minecraft.entity.Entity;
 import net.minecraft.entity.EntityType;
+import net.minecraft.entity.LivingEntity;
 import net.minecraft.entity.ai.goal.*;
 import net.minecraft.entity.attribute.DefaultAttributeContainer;
 import net.minecraft.entity.attribute.EntityAttributes;
 import net.minecraft.entity.damage.DamageSource;
+import net.minecraft.entity.damage.DamageTypes;
 import net.minecraft.entity.data.DataTracker;
 import net.minecraft.entity.data.TrackedData;
 import net.minecraft.entity.data.TrackedDataHandlerRegistry;
 import net.minecraft.entity.mob.Angerable;
-import net.minecraft.entity.mob.SilverfishEntity;
 import net.minecraft.entity.passive.AnimalEntity;
 import net.minecraft.entity.passive.PassiveEntity;
 import net.minecraft.entity.player.PlayerEntity;
 import net.minecraft.entity.projectile.PersistentProjectileEntity;
+import net.minecraft.item.ArmorItem;
+import net.minecraft.item.ArmorMaterials;
+import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 import net.minecraft.nbt.NbtCompound;
 import net.minecraft.server.world.ServerWorld;
 import net.minecraft.sound.SoundEvent;
 import net.minecraft.sound.SoundEvents;
 import net.minecraft.util.TimeHelper;
-import net.minecraft.util.math.BlockPos;
-import net.minecraft.util.math.Direction;
 import net.minecraft.util.math.intprovider.UniformIntProvider;
-import net.minecraft.util.math.random.Random;
-import net.minecraft.world.GameRules;
 import net.minecraft.world.World;
-import net.minecraft.world.WorldAccess;
-import net.sas.avelwinter.entity.ModEntities;
 import net.sas.avelwinter.sound.ModSounds;
 import org.jetbrains.annotations.Nullable;
 import software.bernie.geckolib.animatable.GeoEntity;
@@ -41,7 +37,7 @@ import software.bernie.geckolib.core.animatable.instance.SingletonAnimatableInst
 import software.bernie.geckolib.core.animation.*;
 import software.bernie.geckolib.core.object.PlayState;
 
-import java.util.EnumSet;
+
 import java.util.UUID;
 
 public class WalkingCactusEntity extends AnimalEntity implements GeoEntity, Angerable {
@@ -74,6 +70,8 @@ public class WalkingCactusEntity extends AnimalEntity implements GeoEntity, Ange
                 .add(EntityAttributes.GENERIC_MOVEMENT_SPEED, 0.25f);
     }
 
+
+
     @Override
     protected void initDataTracker() {
         super.initDataTracker();
@@ -94,7 +92,7 @@ public class WalkingCactusEntity extends AnimalEntity implements GeoEntity, Ange
 
     @Override
     protected @Nullable SoundEvent getHurtSound(DamageSource source) {
-        return SoundEvents.ENTITY_GENERIC_HURT;
+        return SoundEvents.BLOCK_ANVIL_PLACE;
     }
 
     @Override
@@ -136,6 +134,9 @@ public class WalkingCactusEntity extends AnimalEntity implements GeoEntity, Ange
     }
 
     public boolean damage(DamageSource source, float amount) {
+        if (source.isOf(DamageTypes.CACTUS)) {
+            return false; // Если урон от кактуса, не получаем урон
+        }
         if (this.isInvulnerableTo(source)) {
             return false;
         } else {
@@ -147,14 +148,31 @@ public class WalkingCactusEntity extends AnimalEntity implements GeoEntity, Ange
             return super.damage(source, amount);
         }
     }
+    @Override
     public boolean tryAttack(Entity target) {
+        if (target instanceof PlayerEntity player && wearsLeatherArmor(player)) {
+            setAngerTime(0);
+            return false;
+        }
         boolean bl = target.damage(this.getDamageSources().mobAttack(this), (float)((int)this.getAttributeValue(EntityAttributes.GENERIC_ATTACK_DAMAGE)));
         if (bl) {
             this.applyDamageEffects(this, target);
         }
-
         return bl;
+
     }
+
+    private boolean wearsLeatherArmor(PlayerEntity player) {
+        for (ItemStack armorStack : player.getArmorItems()) {
+            Item item = armorStack.getItem();
+            if (armorStack.isEmpty() || !(item instanceof ArmorItem) || ((ArmorItem)item).getMaterial() != ArmorMaterials.LEATHER) {
+                return false;
+            }
+        }
+        return true;
+    }
+
+
     @Override
     public int getAngerTime() {
         return this.dataTracker.get(ANGER_TIME);
@@ -173,6 +191,17 @@ public class WalkingCactusEntity extends AnimalEntity implements GeoEntity, Ange
     @Override
     public void setAngryAt(@Nullable UUID angryAt) {this.angryAt = angryAt;}
     public void chooseRandomAngerTime() {this.setAngerTime(ANGER_TIME_RANGE.get(this.random));}
+    @Override
+    public boolean shouldAngerAt(LivingEntity entity) {
+        if(entity instanceof PlayerEntity player && wearsLeatherArmor(player)){
+            return false;
+        }
+        if (!this.canTarget(entity)) {
+            return false;
+        } else {
+            return entity.getType() == EntityType.PLAYER && this.isUniversallyAngry(entity.getWorld()) || entity.getUuid().equals(this.getAngryAt());
+        }
+    }
 
 
 }
