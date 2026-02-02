@@ -5,6 +5,7 @@
   "item.avelwinter.blue_ferret_spawn_egg": "Призыв Синехвостого хорька",
   "item.avelwinter.walking_cactus_spawn_egg": "Призыв Бродячего кактуса",
   "item.avelwinter.cactus_dog_spawn_egg": "Призыв Кактусовой собачки",
+  "item.avelwinter.pivo_davida_spawn_egg": "Призыв Пивной кружки",
   "item.avelwinter.cactus_leather": "Кожа кактуса",
 
   "entity.avelwinter.bluewolf": "Синегривый волк",
@@ -70,7 +71,19 @@
   "block.avelwinter.redmaple_fense_gate": "Клиновая калитка",
   "block.avelwinter.redmaple_planks_slab_two": "Клиновая плита ДВА",
   "block.avelwinter.redmaple_stairs_two":"Клиновые ступеньки ДВА",
-
+  "block.avelwinter.maple_coffee_table": "Клиновы кофейный столик",
+  "block.avelwinter.sake_set": "Набор саке",
+  "block.avelwinter.nefrit_banner": "Набор саке",
+  "block.avelwinter.bambuk_wind": "Бамбуковый ветерок",
+  "block.avelwinter.wild_rice": "Дикий рис",
+  "block.avelwinter.ginkgo_green_leaves": "Зелёная листва гинко",
+  "block.avelwinter.ginkgo_yellow_leaves": "Жёлтая листва гинко",
+  "block.avelwinter.ginkgo_log": "Древесина клёна",
+  "block.avelwinter.ginkgo_wood": "Клён",
+  "block.avelwinter.hewn_ginkgo_log": "Обтёсанная древесина клёна",
+  "block.avelwinter.hewn_ginkgo_wood": "Обтёсанный клён",
+  "block.avelwinter.grass_block_bot_ginkgobiom": "Земля гинкго",
+  "block.avelwinter.grass_block_ginkgobiom": "Трава гинкго",
 
   "itemgroup.wood": "Aфериум: Деревья",
   "itemgroup.test": "Афериум: Вечная зима",

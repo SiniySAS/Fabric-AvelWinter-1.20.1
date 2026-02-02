@@ -12,6 +12,7 @@ import net.sas.avelwinter.entity.custom.BlueFerret.BlueFerretEntity;
 import net.sas.avelwinter.entity.custom.BlueWolfEntity;
 import net.sas.avelwinter.entity.custom.CactusDog.CactusDogEntity;
 import net.sas.avelwinter.entity.custom.CactusDogPappyEntity;
+import net.sas.avelwinter.entity.custom.PivoDavidaEntity;
 import net.sas.avelwinter.entity.custom.WalkingCactus.WalkingCactusEntity;
 
 
@@ -36,5 +37,9 @@ public class ModEntities {
     public static final EntityType<CactusDogPappyEntity> CACTUS_PAPPY_DOG = Registry.register(Registries.ENTITY_TYPE,
             new Identifier(AvelWinter.MOD_ID, "cactus_dog_pappy"),
             FabricEntityTypeBuilder.create(SpawnGroup.CREATURE, CactusDogPappyEntity::new)
+                    .dimensions(EntityDimensions.fixed(0.8f,1.15f)).build());
+    public static final EntityType<PivoDavidaEntity> PIVO_DAVIDA = Registry.register(Registries.ENTITY_TYPE,
+            new Identifier(AvelWinter.MOD_ID, "pivo_davida"),
+            FabricEntityTypeBuilder.create(SpawnGroup.CREATURE, PivoDavidaEntity::new)
                     .dimensions(EntityDimensions.fixed(0.8f,1.15f)).build());
 }

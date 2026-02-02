@@ -39,6 +39,7 @@ public class ModItemGroups {
                         entries.add(ModBlocks.IVA_WOOD);
                         entries.add(ModBlocks.IVA_LEAVES);
                         entries.add(ModBlocks.IVA_VINE);
+                        entries.add(ModBlocks.WILDE_RICE);
 
 
 
@@ -91,6 +92,19 @@ public class ModItemGroups {
                         entries.add(ModBlocks.DESERT_FLOWER_2);
                         entries.add(ModBlocks.DESERT_FLOWER_3);
                         entries.add(ModBlocks.DESERT_FLOWER_4);
+                        entries.add((ModBlocks.MAPLE_COFFEE_TABLE));
+                        entries.add(ModBlocks.SAKE_SET);
+                        entries.add(ModBlocks.NEFRIT_BANNER);
+                        entries.add(ModBlocks.BAMBUK_WIND);
+                        entries.add(ModBlocks.GINKGO_GREEN_LEAVES);
+                        entries.add(ModBlocks.GINKGO_YELLOW_LEAVES);
+                        entries.add(ModBlocks.GINKGO_WOOD);
+                        entries.add(ModBlocks.GINKGO_LOG);
+                        entries.add(ModBlocks.HEWN_GINKGO_WOOD);
+                        entries.add(ModBlocks.HEWN_GINKGO_LOG);
+                        entries.add(ModBlocks.GRASS_BLOCK_GINKGOBIOM);
+                        entries.add(ModBlocks.GRASS_BLOCK_BOT_GINKGOBIOM);
+
 
                     }).build());
     public static final ItemGroup MOBS = Registry.register(Registries.ITEM_GROUP, new Identifier(AvelWinter.MOD_ID, "mobs"),
@@ -100,6 +114,7 @@ public class ModItemGroups {
                         entries.add(ModItems.BLUE_FERRET_SPAWN_EGG);
                         entries.add(ModItems.WALKING_CACTUS_SPAWN_EGG);
                         entries.add(ModItems.CACTUS_DOG_SPAWN_EGG);
+                        entries.add(ModItems.PIVO_DAVIDA_SPAWN_EGG);
                     }).build());
 
     public static void registerItemGroups() {

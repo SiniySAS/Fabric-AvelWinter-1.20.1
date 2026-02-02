@@ -10,6 +10,7 @@ import net.sas.avelwinter.entity.client.BlueWolf.BlueWolfRenderer;
 import net.sas.avelwinter.entity.client.Cactus.WalkingCactusRenderer;
 import net.sas.avelwinter.entity.client.CactusDog.CactusDogRenderer;
 import net.sas.avelwinter.entity.client.CactusDogPappy.CactusDogPappyRenderer;
+import net.sas.avelwinter.entity.client.PivoDavida.PivoDavidaRenderer;
 
 
 import static net.sas.avelwinter.block.ModBlocks.*;
@@ -20,7 +21,7 @@ public class AvelWinterClient implements ClientModInitializer {
         BlockRenderLayerMap.INSTANCE.putBlocks(RenderLayer.getCutout(),COLD_CRYSTAL_BUD,SNOW_GRASS,SNOW_VINES,SNOW_VINES_PLANT,ICICLE,IVA_VINE,REDMAPLE_GRASS,
                 REDMAPLE_PETALS, REDMAPLE_FLOWER, POTTED_REDMAPLE_FLOWER, REDMAPLE_FLOWER_LONG, CACTUS_FLOWER_1, POTTED_CACTUS_FLOWER_1,
                 CACTUS_FLOWER_2, POTTED_CACTUS_FLOWER_2, CACTUS_FLOWER_3, POTTED_CACTUS_FLOWER_3, CACTUS_FLOWER_4, POTTED_CACTUS_FLOWER_4,
-                DESERT_FLOWER_1, DESERT_FLOWER_2,DESERT_FLOWER_3,DESERT_FLOWER_4);
+                DESERT_FLOWER_1, DESERT_FLOWER_2,DESERT_FLOWER_3,DESERT_FLOWER_4, BAMBUK_WIND, WILDE_RICE);
 
 
 
@@ -29,6 +30,7 @@ public class AvelWinterClient implements ClientModInitializer {
         EntityRendererRegistry.register(ModEntities.BLUEFERRET, BlueFerretRenderer::new);
         EntityRendererRegistry.register(ModEntities.BLUEWOLF, BlueWolfRenderer::new);
         EntityRendererRegistry.register(ModEntities.WALKING_CACTUS, WalkingCactusRenderer::new);
+        EntityRendererRegistry.register(ModEntities.PIVO_DAVIDA, PivoDavidaRenderer::new);
 
 
     }

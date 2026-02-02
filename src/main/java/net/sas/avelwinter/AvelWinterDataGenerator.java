@@ -5,6 +5,7 @@ import net.fabricmc.fabric.api.datagen.v1.FabricDataGenerator;
 import net.minecraft.registry.RegistryBuilder;
 import net.minecraft.registry.RegistryKeys;
 import net.sas.avelwinter.datagen.*;
+import net.sas.avelwinter.world.biome.ModBiomes;
 import net.sas.avelwinter.world.dimension.ModDimensions;
 
 public class AvelWinterDataGenerator implements DataGeneratorEntrypoint {
@@ -17,6 +18,11 @@ public class AvelWinterDataGenerator implements DataGeneratorEntrypoint {
 		pack.addProvider(ModModelProvider::new);
 		pack.addProvider(ModRecipeProvider::new);
 		pack.addProvider((ModLootTableProvider::new));
+		pack.addProvider(ModWorldGenerator::new);
 	}
 
+	@Override
+	public void buildRegistry(RegistryBuilder registryBuilder) {
+		registryBuilder.addRegistry(RegistryKeys.BIOME, ModBiomes::boostrap);
+	}
 }

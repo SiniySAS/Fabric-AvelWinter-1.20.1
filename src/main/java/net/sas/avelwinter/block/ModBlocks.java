@@ -14,9 +14,7 @@ import net.minecraft.sound.BlockSoundGroup;
 import net.minecraft.util.Identifier;
 import net.minecraft.util.math.intprovider.UniformIntProvider;
 import net.sas.avelwinter.AvelWinter;
-import net.sas.avelwinter.block.custom.DesertPlants;
-import net.sas.avelwinter.block.custom.DesertPlantsTall;
-import net.sas.avelwinter.block.custom.Grass_Block_Maplebiom;
+import net.sas.avelwinter.block.custom.*;
 import net.sas.avelwinter.item.custom.Icicle;
 import net.sas.avelwinter.item.custom.Snow_Vines;
 import net.sas.avelwinter.item.custom.Snow_Vines_Plant;
@@ -43,6 +41,15 @@ public class ModBlocks {
             new ButtonBlock(FabricBlockSettings.copyOf(Blocks.OAK_BUTTON), BlockSetType.IRON, 10, true));
     public static final Block REDMAPLE_PLANKS_PRESSURE_PLATE = registerBlock("redmaple_planks_pressure_plate",
             new PressurePlateBlock(PressurePlateBlock.ActivationRule.EVERYTHING,FabricBlockSettings.copyOf(Blocks.OAK_PRESSURE_PLATE), BlockSetType.IRON));
+
+    public static final Block MAPLE_COFFEE_TABLE = registerBlock("maple_coffee_table",
+            new MapleCoffeeTableClass(AbstractBlock.Settings.create().nonOpaque()));
+    public static final Block SAKE_SET = registerBlock("sake_set",
+            new SakeSetBlock(AbstractBlock.Settings.create().nonOpaque()));
+    public static final Block NEFRIT_BANNER = registerBlock("nefrit_banner",
+            new NefritBanner(AbstractBlock.Settings.create().nonOpaque()));
+    public static final Block BAMBUK_WIND = registerBlock("bambuk_wind",
+            new BambukWind(AbstractBlock.Settings.create().nonOpaque()));
 
     public static final Block REDMAPLE_FLOWER_LONG = registerBlock("redmaple_flower_long",
             new TallFlowerBlock(FabricBlockSettings.copyOf(Blocks.ALLIUM)));
@@ -145,6 +152,8 @@ public class ModBlocks {
             new Snow_Vines(AbstractBlock.Settings.copy(Blocks.WEEPING_VINES).luminance(state -> 7)));
     public static final Block SNOW_GRASS = registerBlock("snow_grass",
             new FernBlock(FabricBlockSettings.copyOf(Blocks.GRASS).luminance(state -> 7)));
+    public static final Block WILDE_RICE = registerBlock("wild_rice",
+            new FernBlock(FabricBlockSettings.copyOf(Blocks.GRASS)));
     public static final Block COLD_CRYSTAL_BUD = registerBlock("cold_crystal_bud",
             new AmethystClusterBlock(7,3,FabricBlockSettings.copyOf(Blocks.AMETHYST_CLUSTER)));
     public static final Block COLD_CRYSTAL_BLOCK = registerBlock("cold_crystal_block",
@@ -172,6 +181,25 @@ public class ModBlocks {
     public static final Block COLD_COAL_ORE = registerBlock("cold_coal_ore",
             new ExperienceDroppingBlock(FabricBlockSettings.copyOf(Blocks.COAL_ORE).requiresTool().strength(3.0F, 3.0F),
                     UniformIntProvider.create(0, 2)));
+
+    public static final Block GINKGO_GREEN_LEAVES = registerBlock("ginkgo_green_leaves",
+            new LeavesBlock(FabricBlockSettings.copyOf(Blocks.OAK_LEAVES)));
+    public static final Block GINKGO_YELLOW_LEAVES = registerBlock("ginkgo_yellow_leaves",
+            new LeavesBlock(FabricBlockSettings.copyOf(Blocks.OAK_LEAVES)));
+    public static final Block GINKGO_LOG = registerBlock("ginkgo_log",
+            new PillarBlock(FabricBlockSettings.copyOf(Blocks.OAK_LOG)));
+    public static final Block GINKGO_WOOD = registerBlock("ginkgo_wood",
+            new PillarBlock(FabricBlockSettings.copyOf(Blocks.OAK_WOOD)));
+    public static final Block HEWN_GINKGO_LOG = registerBlock("hewn_ginkgo_log",
+            new PillarBlock(FabricBlockSettings.copyOf(Blocks.STRIPPED_OAK_LOG)));
+    public static final Block HEWN_GINKGO_WOOD = registerBlock("hewn_ginkgo_wood",
+            new PillarBlock(FabricBlockSettings.copyOf(Blocks.STRIPPED_OAK_WOOD)));
+    public static final Block GRASS_BLOCK_BOT_GINKGOBIOM = registerBlock("grass_block_bot_ginkgobiom",
+            new Block(FabricBlockSettings.copyOf(Blocks.DIRT)));
+    public static final Block GRASS_BLOCK_GINKGOBIOM = registerBlock("grass_block_ginkgobiom",
+            new Grass_Block_Ginkgobiom(FabricBlockSettings.copyOf(Blocks.GRASS_BLOCK)));
+
+
 
 
     private static Block registerBlock(String name, Block block) {

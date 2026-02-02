@@ -2,6 +2,7 @@ package net.sas.avelwinter.datagen;
 
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricModelProvider;
+import net.fabricmc.fabric.impl.client.itemgroup.CreativeGuiExtensions;
 import net.minecraft.block.BlockState;
 import net.minecraft.data.client.*;
 import net.minecraft.util.Identifier;
@@ -17,6 +18,7 @@ public class ModModelProvider extends FabricModelProvider {
 
     @Override
     public void generateBlockStateModels(BlockStateModelGenerator blockStateModelGenerator) {
+        blockStateModelGenerator.registerTintableCross(ModBlocks.WILDE_RICE, BlockStateModelGenerator.TintType.NOT_TINTED);
         blockStateModelGenerator.registerFlowerPotPlant(ModBlocks.REDMAPLE_FLOWER, ModBlocks.POTTED_REDMAPLE_FLOWER, BlockStateModelGenerator.TintType.NOT_TINTED);
         blockStateModelGenerator.registerFlowerPotPlant(ModBlocks.CACTUS_FLOWER_1, ModBlocks.POTTED_CACTUS_FLOWER_1, BlockStateModelGenerator.TintType.NOT_TINTED);
         blockStateModelGenerator.registerFlowerPotPlant(ModBlocks.CACTUS_FLOWER_2, ModBlocks.POTTED_CACTUS_FLOWER_2, BlockStateModelGenerator.TintType.NOT_TINTED);
@@ -24,6 +26,16 @@ public class ModModelProvider extends FabricModelProvider {
         blockStateModelGenerator.registerFlowerPotPlant(ModBlocks.CACTUS_FLOWER_4, ModBlocks.POTTED_CACTUS_FLOWER_4, BlockStateModelGenerator.TintType.NOT_TINTED);
         blockStateModelGenerator.registerLog(ModBlocks.REDMAPLE_LOG).log(ModBlocks.REDMAPLE_LOG).wood(ModBlocks.REDMAPLE_WOOD);
         blockStateModelGenerator.registerLog(ModBlocks.WILDHAZEL_LOG).wood(ModBlocks.WILDHAZEL_WOOD);
+        blockStateModelGenerator.registerNorthDefaultHorizontalRotation(ModBlocks.MAPLE_COFFEE_TABLE);
+        blockStateModelGenerator.registerNorthDefaultHorizontalRotation(ModBlocks.SAKE_SET);
+        blockStateModelGenerator.registerNorthDefaultHorizontalRotation(ModBlocks.NEFRIT_BANNER);
+        blockStateModelGenerator.registerNorthDefaultHorizontalRotation(ModBlocks.BAMBUK_WIND);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.GINKGO_GREEN_LEAVES);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.GINKGO_YELLOW_LEAVES);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.GRASS_BLOCK_BOT_GINKGOBIOM);
+        blockStateModelGenerator.registerLog(ModBlocks.GINKGO_LOG).log(ModBlocks.GINKGO_LOG).wood(ModBlocks.GINKGO_WOOD);
+        blockStateModelGenerator.registerLog(ModBlocks.HEWN_GINKGO_LOG).log(ModBlocks.HEWN_GINKGO_LOG).wood(ModBlocks.HEWN_GINKGO_WOOD);
+
 
         BlockStateModelGenerator.BlockTexturePool wildhazel = blockStateModelGenerator.registerCubeAllModelTexturePool(ModBlocks.WILDHAZEL_PLANKS);
         wildhazel.slab(ModBlocks.WILDHAZEL_SLAB);
@@ -57,6 +69,8 @@ public class ModModelProvider extends FabricModelProvider {
         itemModelGenerator.register(ModItems.WALKING_CACTUS_SPAWN_EGG,
                 new Model(Optional.of(new Identifier("item/template_spawn_egg")),Optional.empty()));
         itemModelGenerator.register(ModItems.CACTUS_DOG_SPAWN_EGG,
+                new Model(Optional.of(new Identifier("item/template_spawn_egg")),Optional.empty()));
+        itemModelGenerator.register(ModItems.PIVO_DAVIDA_SPAWN_EGG,
                 new Model(Optional.of(new Identifier("item/template_spawn_egg")),Optional.empty()));
     }
 
