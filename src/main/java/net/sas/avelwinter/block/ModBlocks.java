@@ -195,9 +195,9 @@ public class ModBlocks {
     public static final Block HEWN_GINKGO_WOOD = registerBlock("hewn_ginkgo_wood",
             new PillarBlock(FabricBlockSettings.copyOf(Blocks.STRIPPED_OAK_WOOD)));
     public static final Block GRASS_BLOCK_BOT_GINKGOBIOM = registerBlock("grass_block_bot_ginkgobiom",
-            new Block(FabricBlockSettings.copyOf(Blocks.DIRT)));
+            new Block(FabricBlockSettings.copyOf(Blocks.STONE)));
     public static final Block GRASS_BLOCK_GINKGOBIOM = registerBlock("grass_block_ginkgobiom",
-            new Grass_Block_Ginkgobiom(FabricBlockSettings.copyOf(Blocks.GRASS_BLOCK)));
+            new Grass_Block_Ginkgobiom(FabricBlockSettings.copyOf(Blocks.STONE)));
 
 
 

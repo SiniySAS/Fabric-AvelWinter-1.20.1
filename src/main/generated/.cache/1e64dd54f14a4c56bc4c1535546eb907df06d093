@@ -1,4 +1,4 @@
-// 1.20.1	2026-02-02T23:08:33.7975762	Avel Winter/Model Definitions
+// 1.20.1	2026-02-03T02:58:50.5884107	Avel Winter/Model Definitions
 0a5b1daa31d71a93846081521aa075ce91e2626d assets\avelwinter\blockstates\redmaple_planks_two.json
 ded30573c395bce8d424117b2d6dae420d91e5f5 assets\avelwinter\models\block\redmaple_planks_slab_two.json
 464fcad0f0dce1229569116194c2b96fddd284a6 assets\avelwinter\models\block\wildhazel_button.json
@@ -27,8 +27,8 @@ ee1008ef09f8ed73f965acb0cd14f9d761d0aea9 assets\avelwinter\models\item\sake_set.
 41c6305db97a7bc3e8f693fe32c0f62dd60441fa assets\avelwinter\models\block\ginkgo_wood.json
 cf8d7389633d7822c155784525504a81ba1ae8f7 assets\avelwinter\models\item\wildhazel_fense_gate.json
 27aa13a49004395c2032410dc7538717becec963 assets\avelwinter\models\block\cactus_flower_1.json
-8b6a387452f511623191a9ed50be80dde06b2078 assets\avelwinter\blockstates\wildhazel_fense.json
 4ef999b75593e27d7a539487a48fee09fb3b1f63 assets\avelwinter\blockstates\ginkgo_wood.json
+8b6a387452f511623191a9ed50be80dde06b2078 assets\avelwinter\blockstates\wildhazel_fense.json
 d1a35101aa25ceb10bbeedb7ad080d2ec5fa9a01 assets\avelwinter\models\item\bambuk_wind.json
 04257024ffafb1f2b40624a6bdee8b588b059967 assets\avelwinter\models\item\redmaple_planks.json
 b158b405b30e21842cf5f4a3ba1e487c0def05b9 assets\avelwinter\models\block\wildhazel_fense_post.json
@@ -126,9 +126,9 @@ af8cb2898dad9b9362d3ec53c210951eeaa7bf1f assets\avelwinter\models\block\wildhaze
 eb9ca42cb85c0ec8cee906bc5364810c66372b98 assets\avelwinter\models\block\wildhazel_stairs_outer.json
 4633cb05fb9913fa6625bd077b4d02017946e1dc assets\avelwinter\models\item\wildhazel_fense.json
 99111105907d3ebaad092ad8bf33d0f0bc6bbeb1 assets\avelwinter\models\item\ginkgo_green_leaves.json
+69b1f1ba0cb11d55e0f6a7423f6de0285f4c55ac assets\avelwinter\models\block\wildhazel_stairs_inner.json
 085aaa1e1e7817aaa2d570edd0a7ebfe14526879 assets\avelwinter\models\item\redmaple_planks_slab.json
 3154c1a41360d38e478f0dbc614b9c5f205486cb assets\avelwinter\blockstates\redmaple_planks_pressure_plate.json
-69b1f1ba0cb11d55e0f6a7423f6de0285f4c55ac assets\avelwinter\models\block\wildhazel_stairs_inner.json
 63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets\avelwinter\models\item\blue_ferret_spawn_egg.json
 63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets\avelwinter\models\item\cactus_dog_spawn_egg.json
 ad518baffe0fe7d086323eb3b216861fb7dc599c assets\avelwinter\models\block\redmaple_fense_gate_open.json
