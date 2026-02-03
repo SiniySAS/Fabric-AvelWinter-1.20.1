@@ -2,6 +2,7 @@ package net.sas.avelwinter.block;
 
 import net.fabricmc.fabric.api.item.v1.FabricItemSettings;
 import net.fabricmc.fabric.api.object.builder.v1.block.FabricBlockSettings;
+import net.kyrptonaught.customportalapi.CustomPortalBlock;
 import net.minecraft.block.*;
 import net.minecraft.block.enums.Instrument;
 import net.minecraft.block.piston.PistonBehavior;
@@ -18,6 +19,8 @@ import net.sas.avelwinter.block.custom.*;
 import net.sas.avelwinter.item.custom.Icicle;
 import net.sas.avelwinter.item.custom.Snow_Vines;
 import net.sas.avelwinter.item.custom.Snow_Vines_Plant;
+
+import java.util.concurrent.CyclicBarrier;
 
 
 public class ModBlocks {
@@ -87,6 +90,11 @@ public class ModBlocks {
             new DesertPlants(StatusEffects.INSTANT_DAMAGE, 1,FabricBlockSettings.copyOf(Blocks.OXEYE_DAISY)));
     public static final Block POTTED_CACTUS_FLOWER_4 = registerBlock("potted_cactus_flower_4",
             new FlowerPotBlock(CACTUS_FLOWER_4, FabricBlockSettings.copyOf(Blocks.POTTED_OXEYE_DAISY).nonOpaque()));
+
+    public static final Block GINKGO_FLOWER = registerBlock("ginkgo_flower",
+            new FlowerBlock(StatusEffects.LUCK, 10, FabricBlockSettings.copyOf(Blocks.ALLIUM)));
+    public static final Block POTTED_GINKGO_FLOWER = registerBlock("potted_ginkgo_flower",
+            new FlowerPotBlock(GINKGO_FLOWER, FabricBlockSettings.copyOf(Blocks.POTTED_ALLIUM)));
 
     public static final Block REDMAPLE_PETALS = registerBlock("redmaple_petals",
             new FlowerbedBlock(FabricBlockSettings.copyOf(Blocks.PINK_PETALS)));
@@ -198,6 +206,11 @@ public class ModBlocks {
             new Block(FabricBlockSettings.copyOf(Blocks.STONE)));
     public static final Block GRASS_BLOCK_GINKGOBIOM = registerBlock("grass_block_ginkgobiom",
             new Grass_Block_Ginkgobiom(FabricBlockSettings.copyOf(Blocks.STONE)));
+    public static final Block GRASS_BLOCK_FULL_GINKGOBIOM = registerBlock("grass_block_full_ginkgobiom",
+            new Block(FabricBlockSettings.copyOf(Blocks.GRASS_BLOCK)));
+
+    public static final Block MINE_PORTAL_BLOCK = registerBlock("mine_portal_block",
+            new CustomPortalBlock(FabricBlockSettings.copyOf(Blocks.NETHER_PORTAL)));
 
 
 

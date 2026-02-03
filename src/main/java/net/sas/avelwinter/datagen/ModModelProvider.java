@@ -28,6 +28,7 @@ public class ModModelProvider extends FabricModelProvider {
         blockStateModelGenerator.registerFlowerPotPlant(ModBlocks.CACTUS_FLOWER_2, ModBlocks.POTTED_CACTUS_FLOWER_2, BlockStateModelGenerator.TintType.NOT_TINTED);
         blockStateModelGenerator.registerFlowerPotPlant(ModBlocks.CACTUS_FLOWER_3, ModBlocks.POTTED_CACTUS_FLOWER_3, BlockStateModelGenerator.TintType.NOT_TINTED);
         blockStateModelGenerator.registerFlowerPotPlant(ModBlocks.CACTUS_FLOWER_4, ModBlocks.POTTED_CACTUS_FLOWER_4, BlockStateModelGenerator.TintType.NOT_TINTED);
+        blockStateModelGenerator.registerFlowerPotPlant(ModBlocks.GINKGO_FLOWER, ModBlocks.POTTED_GINKGO_FLOWER, BlockStateModelGenerator.TintType.NOT_TINTED);
         blockStateModelGenerator.registerLog(ModBlocks.REDMAPLE_LOG).log(ModBlocks.REDMAPLE_LOG).wood(ModBlocks.REDMAPLE_WOOD);
         blockStateModelGenerator.registerLog(ModBlocks.WILDHAZEL_LOG).wood(ModBlocks.WILDHAZEL_WOOD);
         blockStateModelGenerator.registerNorthDefaultHorizontalRotation(ModBlocks.MAPLE_COFFEE_TABLE);
@@ -37,8 +38,10 @@ public class ModModelProvider extends FabricModelProvider {
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.GINKGO_GREEN_LEAVES);
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.GINKGO_YELLOW_LEAVES);
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.GRASS_BLOCK_BOT_GINKGOBIOM);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.GRASS_BLOCK_FULL_GINKGOBIOM);
         blockStateModelGenerator.registerLog(ModBlocks.GINKGO_LOG).log(ModBlocks.GINKGO_LOG).wood(ModBlocks.GINKGO_WOOD);
         blockStateModelGenerator.registerLog(ModBlocks.HEWN_GINKGO_LOG).log(ModBlocks.HEWN_GINKGO_LOG).wood(ModBlocks.HEWN_GINKGO_WOOD);
+
 
 
         BlockStateModelGenerator.BlockTexturePool wildhazel = blockStateModelGenerator.registerCubeAllModelTexturePool(ModBlocks.WILDHAZEL_PLANKS);

@@ -84,6 +84,7 @@ public class ModItemGroups {
                         entries.add(ModBlocks.REDMAPLE_PLANKS_SLAB_TWO);
                         entries.add(ModBlocks.REDMAPLE_FLOWER);
                         entries.add(ModBlocks.REDMAPLE_FLOWER_LONG);
+                        entries.add(ModBlocks.GINKGO_FLOWER);
                         entries.add(ModBlocks.CACTUS_FLOWER_1);
                         entries.add(ModBlocks.CACTUS_FLOWER_2);
                         entries.add(ModBlocks.CACTUS_FLOWER_3);
@@ -102,6 +103,7 @@ public class ModItemGroups {
                         entries.add(ModBlocks.GINKGO_LOG);
                         entries.add(ModBlocks.HEWN_GINKGO_WOOD);
                         entries.add(ModBlocks.HEWN_GINKGO_LOG);
+                        entries.add(ModBlocks.GRASS_BLOCK_FULL_GINKGOBIOM);
                         entries.add(ModBlocks.GRASS_BLOCK_GINKGOBIOM);
                         entries.add(ModBlocks.GRASS_BLOCK_BOT_GINKGOBIOM);
 

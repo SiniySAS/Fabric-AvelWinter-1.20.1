@@ -84,6 +84,8 @@
   "block.avelwinter.hewn_ginkgo_wood": "Обтёсанная гинкго",
   "block.avelwinter.grass_block_bot_ginkgobiom": "Земля гинкго",
   "block.avelwinter.grass_block_ginkgobiom": "Трава гинкго",
+  "block.avelwinter.grass_block_full_ginkgobiom": "Блок травы гинкго",
+  "block.avelwinter.ginkgo_flower": "Цветок из долины Гинкго",
 
   "itemgroup.wood": "Aфериум: Деревья",
   "itemgroup.test": "Афериум: Вечная зима",

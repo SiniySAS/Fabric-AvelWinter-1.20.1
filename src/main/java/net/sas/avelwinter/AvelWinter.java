@@ -4,6 +4,9 @@ import net.fabricmc.api.ModInitializer;
 
 import net.fabricmc.fabric.api.event.player.PlayerBlockBreakEvents;
 import net.fabricmc.fabric.api.object.builder.v1.entity.FabricDefaultAttributeRegistry;
+import net.kyrptonaught.customportalapi.CustomPortalBlock;
+import net.kyrptonaught.customportalapi.api.CustomPortalBuilder;
+import net.minecraft.util.Identifier;
 import net.sas.avelwinter.block.ModBlocks;
 
 import net.sas.avelwinter.entity.ModEntities;
@@ -46,5 +49,13 @@ public class AvelWinter implements ModInitializer {
 		FabricDefaultAttributeRegistry.register(ModEntities.PIVO_DAVIDA, PivoDavidaEntity.setAttributes());
 
 		PlayerBlockBreakEvents.AFTER.register(new PlayerBreakCactus());
+
+		CustomPortalBuilder.beginPortal()
+				.frameBlock(ModBlocks.REDMAPLE_LOG)
+				.customPortalBlock((CustomPortalBlock) ModBlocks.MINE_PORTAL_BLOCK)
+				.lightWithItem(ModItems.CHAOSEMERALD)
+				.destDimID(new Identifier(AvelWinter.MOD_ID,"vanse_mine"))
+				.tintColor(0,0,0)
+				.registerPortal();
 	}
 }
