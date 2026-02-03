@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "avelwinter:block/bambuk_wind",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "avelwinter:block/bambuk_wind"
+    },
+    "facing=south": {
+      "model": "avelwinter:block/bambuk_wind",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "avelwinter:block/bambuk_wind",
+      "y": 270
+    }
+  }
+}

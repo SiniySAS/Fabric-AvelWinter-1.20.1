@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "avelwinter:block/nefrit_banner",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "avelwinter:block/nefrit_banner"
+    },
+    "facing=south": {
+      "model": "avelwinter:block/nefrit_banner",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "avelwinter:block/nefrit_banner",
+      "y": 270
+    }
+  }
+}

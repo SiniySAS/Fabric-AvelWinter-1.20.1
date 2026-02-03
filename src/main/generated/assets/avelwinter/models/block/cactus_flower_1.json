@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "avelwinter:block/cactus_flower_1"
+  }
+}

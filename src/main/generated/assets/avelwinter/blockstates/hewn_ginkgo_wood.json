@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "avelwinter:block/hewn_ginkgo_wood",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "avelwinter:block/hewn_ginkgo_wood"
+    },
+    "axis=z": {
+      "model": "avelwinter:block/hewn_ginkgo_wood",
+      "x": 90
+    }
+  }
+}

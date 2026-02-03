@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/leaves",
+  "textures": {
+    "all": "avelwinter:block/ginkgo_green_leaves"
+  }
+}
