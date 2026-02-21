@@ -16,8 +16,6 @@ public class ModItemGroups {
                     .icon(() -> new ItemStack(ModItems.COLD_CRYSTAL_SHARD)).entries((displayContext, entries) -> {
 
 
-
-                        entries.add(ModItems.CHAOSEMERALD);
                         entries.add(ModItems.CACTUS_LEATHER);
                         entries.add(ModItems.COLD_CRYSTAL_SHARD);
 
@@ -97,6 +95,10 @@ public class ModItemGroups {
                         entries.add(ModBlocks.SAKE_SET);
                         entries.add(ModBlocks.NEFRIT_BANNER);
                         entries.add(ModBlocks.BAMBUK_WIND);
+                        entries.add(ModBlocks.BOX_VANCE);
+                        entries.add(ModBlocks.BAMBOO_CHAIR);
+                        entries.add(ModBlocks.PENIS_BOLSHOY);
+
                         entries.add(ModBlocks.GINKGO_GREEN_LEAVES);
                         entries.add(ModBlocks.GINKGO_YELLOW_LEAVES);
                         entries.add(ModBlocks.GINKGO_WOOD);
@@ -106,6 +108,17 @@ public class ModItemGroups {
                         entries.add(ModBlocks.GRASS_BLOCK_FULL_GINKGOBIOM);
                         entries.add(ModBlocks.GRASS_BLOCK_GINKGOBIOM);
                         entries.add(ModBlocks.GRASS_BLOCK_BOT_GINKGOBIOM);
+
+                        entries.add(ModBlocks.ANDON);
+                        entries.add(ModBlocks.THETIN_RED);
+                        entries.add(ModBlocks.THETIN_WHITE);
+                        entries.add(ModBlocks.CHABUDAI);
+                        entries.add(ModBlocks.TEBURU);
+                        entries.add(ModBlocks.ZABUTON_RED);
+                        entries.add(ModBlocks.ZABUTON_GREEN);
+                        entries.add(ModBlocks.TATAMI);
+                        entries.add(ModBlocks.SHOJI);
+                        entries.add(ModBlocks.SUGI_PANEL);
 
 
                     }).build());
@@ -117,7 +130,17 @@ public class ModItemGroups {
                         entries.add(ModItems.WALKING_CACTUS_SPAWN_EGG);
                         entries.add(ModItems.CACTUS_DOG_SPAWN_EGG);
                         entries.add(ModItems.PIVO_DAVIDA_SPAWN_EGG);
+                        entries.add(ModItems.DRAGON_DECORATION_SPAWN_EGG);
                     }).build());
+
+    public static final ItemGroup TOOLS_AND_TESTS = Registry.register(Registries.ITEM_GROUP, new Identifier(AvelWinter.MOD_ID, "tools_and_tests"),
+            FabricItemGroup.builder().displayName(Text.translatable("itemgroup.tools_and_tests"))
+                    .icon(() -> new ItemStack(ModItems.CHAOSEMERALD)).entries((displayContext, entries) -> {
+                        entries.add(ModItems.CHAOSEMERALD);
+                        entries.add(ModBlocks.MINE_PORTAL_BLOCK);
+                        entries.add(ModBlocks.CHAOTIC_ZONE_PORTAL_BLOCK);
+                    }).build());
+
 
     public static void registerItemGroups() {
         AvelWinter.LOGGER.info("Register Item Groups for" + AvelWinter.MOD_ID);

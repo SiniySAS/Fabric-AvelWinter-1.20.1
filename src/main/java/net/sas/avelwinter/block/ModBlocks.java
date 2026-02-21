@@ -20,7 +20,6 @@ import net.sas.avelwinter.item.custom.Icicle;
 import net.sas.avelwinter.item.custom.Snow_Vines;
 import net.sas.avelwinter.item.custom.Snow_Vines_Plant;
 
-import java.util.concurrent.CyclicBarrier;
 
 
 public class ModBlocks {
@@ -52,6 +51,12 @@ public class ModBlocks {
     public static final Block NEFRIT_BANNER = registerBlock("nefrit_banner",
             new NefritBanner(AbstractBlock.Settings.create().nonOpaque()));
     public static final Block BAMBUK_WIND = registerBlock("bambuk_wind",
+            new BambukWind(AbstractBlock.Settings.create().nonOpaque()));
+    public static final Block BOX_VANCE = registerBlock("box_vance",
+            new BoxVance(AbstractBlock.Settings.create().nonOpaque()));
+    public static final Block BAMBOO_CHAIR = registerBlock("bamboo_chair",
+            new BambooChair(AbstractBlock.Settings.create()));
+    public static final Block PENIS_BOLSHOY = registerBlock("penis_bolshoy",
             new BambukWind(AbstractBlock.Settings.create().nonOpaque()));
 
     public static final Block REDMAPLE_FLOWER_LONG = registerBlock("redmaple_flower_long",
@@ -138,6 +143,26 @@ public class ModBlocks {
             new FenceBlock(FabricBlockSettings.copyOf(Blocks.OAK_FENCE)));
     public static final Block WILDHAZEL_FENSE_GATE = registerBlock("wildhazel_fense_gate",
             new FenceGateBlock(FabricBlockSettings.copyOf(Blocks.OAK_FENCE_GATE), WoodType.ACACIA));
+    public static final Block THETIN_WHITE = registerBlock("thetin_white",
+            new ThetinWhite(FabricBlockSettings.create().luminance(state -> 15).sounds(BlockSoundGroup.BAMBOO).nonOpaque()));
+    public static final Block THETIN_RED = registerBlock("thetin_red",
+            new ThetinWhite(FabricBlockSettings.create().luminance(state -> 15).sounds(BlockSoundGroup.BAMBOO).nonOpaque()));
+    public static final Block CHABUDAI = registerBlock("chabudai",
+            new ChabudaiTable(FabricBlockSettings.create()));
+    public static final Block ANDON = registerBlock("andon",
+            new AndonLanter(FabricBlockSettings.create().luminance(state -> 10).sounds(BlockSoundGroup.BAMBOO).nonOpaque()));
+    public static final Block TEBURU = registerBlock("teburu",
+            new TeburuTable(AbstractBlock.Settings.create().nonOpaque()));
+    public static final Block ZABUTON_RED = registerBlock("zabuton_red",
+            new Zabuton(AbstractBlock.Settings.create().nonOpaque()));
+    public static final Block ZABUTON_GREEN = registerBlock("zabuton_green",
+            new Zabuton(AbstractBlock.Settings.create().nonOpaque()));
+    public static final Block TATAMI = registerBlock("tatami",
+            new TatamiBlock(FabricBlockSettings.copyOf(Blocks.WHITE_WOOL)));
+    public static final Block SHOJI = registerBlock("shoji",
+            new PillarBlock(AbstractBlock.Settings.copy(Blocks.GLASS)));
+    public static final Block SUGI_PANEL = registerBlock("sugi_panel",
+            new Block(FabricBlockSettings.copyOf(Blocks.OAK_PLANKS)));
 
 
     public static final Block WILDHAZEL_LISTVA = registerBlock("wildhazel_listva",
@@ -209,10 +234,30 @@ public class ModBlocks {
     public static final Block GRASS_BLOCK_FULL_GINKGOBIOM = registerBlock("grass_block_full_ginkgobiom",
             new Block(FabricBlockSettings.copyOf(Blocks.GRASS_BLOCK)));
 
+
     public static final Block MINE_PORTAL_BLOCK = registerBlock("mine_portal_block",
             new CustomPortalBlock(FabricBlockSettings.copyOf(Blocks.NETHER_PORTAL)));
+    public static final Block CHAOTIC_ZONE_PORTAL_BLOCK = registerBlock("chaotic_zone_portal_block",
+            new CustomPortalBlock(FabricBlockSettings.copyOf(Blocks.VERDANT_FROGLIGHT).mapColor(MapColor.LICHEN_GREEN).strength(1.0F).luminance(state -> 15)));
 
 
+
+
+
+//    private static Block registerBlock(String name, Block block, String tooltipKey) {
+//        registerBlockItem(name, block, tooltipKey);
+//        return Registry.register(Registries.BLOCK, new Identifier(AvelWinter.MOD_ID, name), block);
+//    }
+//
+//    private static Item registerBlockItem(String name, Block block, String tooltipKey) {
+//        return Registry.register(Registries.ITEM, new Identifier(AvelWinter.MOD_ID, name),
+//                new BlockItem(block, new FabricItemSettings()) {
+//                    @Override
+//                    public void appendTooltip(ItemStack stack, @Nullable World world, List<Text> tooltip, TooltipContext context) {
+//                        tooltip.add(new TranslatableBuiltInExceptions(tooltipKey));
+//                    }
+//                });
+//    }
 
 
     private static Block registerBlock(String name, Block block) {

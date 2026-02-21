@@ -18,7 +18,7 @@ import net.minecraft.world.BlockView;
 
 public class MapleCoffeeTableClass extends HorizontalFacingBlock {
     public static final DirectionProperty FACING = Properties.HORIZONTAL_FACING;
-    private static final VoxelShape SHAPE = Block.createCuboidShape(0.0, 5.0, 0.0, 16.0, 11.0, 16.0);
+    private static final VoxelShape SHAPE = Block.createCuboidShape(0.0, 0.0, 0.0, 16.0, 16.0, 16.0);
     public MapleCoffeeTableClass(Settings settings) {
         super(settings);
     }

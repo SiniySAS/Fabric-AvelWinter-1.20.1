@@ -6,10 +6,12 @@
   "item.avelwinter.walking_cactus_spawn_egg": "Призыв Бродячего кактуса",
   "item.avelwinter.cactus_dog_spawn_egg": "Призыв Кактусовой собачки",
   "item.avelwinter.pivo_davida_spawn_egg": "Призыв Пивной кружки",
+  "item.avelwinter.dragon_decoration_spawn_egg": "Призыв декорации дракона",
   "item.avelwinter.cactus_leather": "Кожа кактуса",
 
   "entity.avelwinter.bluewolf": "Синегривый волк",
   "entity.avelwinter.blueferret": "Синехвостый хорёк",
+  "entity.avelwinter.dragondecoration": "Декоративный дракон",
 
   "block.avelwinter:iva_leaves" : "Листва ивы",
   "block.avelwinter.iva_log": "Древесина ивы",
@@ -86,10 +88,35 @@
   "block.avelwinter.grass_block_ginkgobiom": "Трава гинкго",
   "block.avelwinter.grass_block_full_ginkgobiom": "Блок травы гинкго",
   "block.avelwinter.ginkgo_flower": "Цветок из долины Гинкго",
+  "block.avelwinter.penis_bolshoy": "Пенис большой",
+  "block.avelwinter.box_vance": "коробочка",
+  "block.avelwinter.bamboo_chair": "Бамбуковый стул",
+  "block.avelwinter.thetin_white": "Белый фонарь Тётин",
+  "block.avelwinter.thetin_red": "Красный фонарь Тётин",
+  "block.avelwinter.chabudai": "Столик Чабудай",
+  "block.avelwinter.teburu": "Столик Тэбуру",
+  "block.avelwinter.andon": "Фонарь Андон",
+  "block.avelwinter.zabuton_green": "Зелёный Забутон ",
+  "block.avelwinter.zabuton_red": "Красный Забутон ",
+  "block.avelwinter.tatami": "Татами",
+  "block.avelwinter.shoji": "Сёдзи",
+  "block.avelwinter.sugi_panel": "Деревянная панель из Суги",
+
+  "tooltip.avelwinter.zabuton.tooltip": "Рай для варикоза",
+  "tooltip.avelwinter.teburu.tooltip": "Старший браток  Чабуди-да-будая",
+  "tooltip.avelwinter.andon.tooltip": "Это фонарь такой, а не школьное обзывательство…",
+  "tooltip.avelwinter.chabudai.tooltip": "Чабуди-да-будай ",
+  "tooltip.avelwinter.thetin_white.tooltip": "Не “Дядин”. Не теряйте его, а то он обиженный вернется сам… ",
+  "tooltip.avelwinter.chaosemerald_shift": "Бореалесы сасааааааааать",
+  "tooltip.tutorialmod.chaosemerald": "Нажмите §eSHIFT§r чтобы увидеть секрет",
+
 
   "itemgroup.wood": "Aфериум: Деревья",
   "itemgroup.test": "Афериум: Вечная зима",
   "itemgroup.mobs": "Афериум: Существа",
+  "itemgroup.tools_and_tests": "Инструменты и Тесты",
 
-  "sounds.avelwinter.chaos_control_cooldown": "Звук кулдауна"
+  "sounds.avelwinter.chaos_control_cooldown": "Звук кулдауна",
+
+  "effect.avelwinter.shadowglowing": "Тень"
 }

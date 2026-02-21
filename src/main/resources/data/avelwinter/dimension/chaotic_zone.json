@@ -1,0 +1,9 @@
+{
+  "type": "avelwinter:chaotic_zone_type",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "layers": []
+    }
+  }
+}

@@ -34,10 +34,10 @@ public class ModItems {
             new SpawnEggItem(ModEntities.CACTUS_DOG,0x006633,0xFF3300, new FabricItemSettings()));
     public static final Item PIVO_DAVIDA_SPAWN_EGG =registerItem("pivo_davida_spawn_egg",
             new SpawnEggItem(ModEntities.PIVO_DAVIDA,0xb15f2d,0x251f13, new FabricItemSettings()));
+    public static final Item DRAGON_DECORATION_SPAWN_EGG = registerItem("dragon_decoration_spawn_egg",
+            new SpawnEggItem(ModEntities.DRAGONDECORATION, 0x000000, 0x202020, new FabricItemSettings()));
 
     private static void addItemsToIngredientItemGroup(FabricItemGroupEntries entries) {
-        entries.add(CHAOSEMERALD);
-        entries.add(COLD_CRYSTAL_SHARD);
         //Тут добавлять другие прелметы...
     }
 

@@ -1,8 +1,11 @@
 package net.sas.avelwinter.item.custom;
 
+import net.minecraft.client.gui.screen.Screen;
+import net.minecraft.client.item.TooltipContext;
 import net.minecraft.entity.player.PlayerEntity;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
+import net.minecraft.text.Text;
 import net.minecraft.util.Hand;
 import net.minecraft.util.TypedActionResult;
 import net.minecraft.util.hit.HitResult;
@@ -11,6 +14,9 @@ import net.minecraft.util.math.Vec3d;
 import net.minecraft.world.RaycastContext;
 import net.minecraft.world.World;
 import net.sas.avelwinter.sound.ModSounds;
+import org.jetbrains.annotations.Nullable;
+
+import java.util.List;
 
 
 public class ChaosEmeraldItem extends Item {
@@ -67,31 +73,18 @@ public class ChaosEmeraldItem extends Item {
         }
 
     }
-
     private boolean isPositionSafe(World world, BlockPos pos) {
         return world.isAir(pos) && world.isAir(pos.up());
     }
-    /*@Override
-   public TypedActionResult<ItemStack> use(World world, PlayerEntity user, Hand hand) {
 
-        if (user.getItemCooldownManager().isCoolingDown(this)) {
-            return TypedActionResult.fail(user.getStackInHand(hand));
-        }
+    public void appendTooltip(ItemStack stack, @Nullable World world, List<Text> tooltip, TooltipContext context) {
 
-
-        Vec3d lookDirection = user.getRotationVec(1.0F);
-        Vec3d newPos = user.getEyePos().add(lookDirection.multiply(20));
-        BlockPos targetPos = new BlockPos((int) newPos.x, (int) newPos.y, (int) newPos.z);
-        if (isPositionSafe(world, targetPos)) {
-            user.setPosition(newPos.x, newPos.y, newPos.z);
-            user.playSound(ModSounds.CHAOS_CONTROL, 0.7f, 1f);
-            user.getItemCooldownManager().set(this, 100);
-            return TypedActionResult.success(user.getStackInHand(hand));
+        if(Screen.hasShiftDown()){
+            tooltip.add(Text.translatable("tooltip.avelwinter.chaosemerald_shift"));
         } else {
-            return TypedActionResult.fail(user.getStackInHand(hand));
+            tooltip.add(Text.translatable("tooltip.tutorialmod.chaosemerald"));
         }
+
+        super.appendTooltip(stack, world, tooltip, context);
     }
-    private boolean isPositionSafe(World world, BlockPos pos) {
-        return world.isAir(pos) && world.isAir(pos.up());
-    }*/
 }

@@ -1,13 +1,8 @@
 package net.sas.avelwinter.datagen;
 
+import com.eliotlash.mclib.math.functions.classic.Mod;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricModelProvider;
-import net.fabricmc.fabric.api.object.builder.v1.block.FabricBlockSettings;
-import net.fabricmc.fabric.impl.client.itemgroup.CreativeGuiExtensions;
-import net.minecraft.block.AbstractBlock;
-import net.minecraft.block.BlockState;
-import net.minecraft.block.Blocks;
-import net.minecraft.block.LeavesBlock;
 import net.minecraft.data.client.*;
 import net.minecraft.util.Identifier;
 import net.sas.avelwinter.block.ModBlocks;
@@ -35,6 +30,17 @@ public class ModModelProvider extends FabricModelProvider {
         blockStateModelGenerator.registerNorthDefaultHorizontalRotation(ModBlocks.SAKE_SET);
         blockStateModelGenerator.registerNorthDefaultHorizontalRotation(ModBlocks.NEFRIT_BANNER);
         blockStateModelGenerator.registerNorthDefaultHorizontalRotation(ModBlocks.BAMBUK_WIND);
+        blockStateModelGenerator.registerNorthDefaultHorizontalRotation(ModBlocks.PENIS_BOLSHOY);
+        blockStateModelGenerator.registerNorthDefaultHorizontalRotation(ModBlocks.BOX_VANCE);
+        blockStateModelGenerator.registerNorthDefaultHorizontalRotation(ModBlocks.BAMBOO_CHAIR);
+        blockStateModelGenerator.registerNorthDefaultHorizontalRotation(ModBlocks.CHABUDAI);
+        blockStateModelGenerator.registerNorthDefaultHorizontalRotation(ModBlocks.TEBURU);
+        blockStateModelGenerator.registerNorthDefaultHorizontalRotation(ModBlocks.ZABUTON_RED);
+        blockStateModelGenerator.registerNorthDefaultHorizontalRotation(ModBlocks.ZABUTON_GREEN);
+        blockStateModelGenerator.registerNorthDefaultHorizontalRotation(ModBlocks.TATAMI);
+
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.SUGI_PANEL);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.CHAOTIC_ZONE_PORTAL_BLOCK);
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.GINKGO_GREEN_LEAVES);
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.GINKGO_YELLOW_LEAVES);
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.GRASS_BLOCK_BOT_GINKGOBIOM);
@@ -79,6 +85,9 @@ public class ModModelProvider extends FabricModelProvider {
                 new Model(Optional.of(new Identifier("item/template_spawn_egg")),Optional.empty()));
         itemModelGenerator.register(ModItems.PIVO_DAVIDA_SPAWN_EGG,
                 new Model(Optional.of(new Identifier("item/template_spawn_egg")),Optional.empty()));
+        itemModelGenerator.register(ModItems.DRAGON_DECORATION_SPAWN_EGG,
+                new Model(Optional.of(new Identifier("item/template_spawn_egg")),Optional.empty()));
+
     }
 
 }

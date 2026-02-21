@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "avelwinter:block/mine_portal_block_ns"
+    },
+    "axis=z": {
+      "model": "avelwinter:block/mine_portal_block_ew"
+    }
+  }
+}

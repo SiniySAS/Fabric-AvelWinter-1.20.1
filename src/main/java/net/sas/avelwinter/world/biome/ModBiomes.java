@@ -24,10 +24,13 @@ public class ModBiomes {
             new Identifier(AvelWinter.MOD_ID, "maple_forest"));
     public static final RegistryKey<Biome> GINKGO_FOREST = RegistryKey.of(RegistryKeys.BIOME,
             new Identifier(AvelWinter.MOD_ID, "ginkgo_forest"));
+    public static final RegistryKey<Biome> CHAOTIC_ZONE_SPACE = RegistryKey.of(RegistryKeys.BIOME,
+            new Identifier(AvelWinter.MOD_ID,"chaotic_zone_space"));
 
     public static void boostrap(Registerable<Biome> context) {
         context.register(MAPLE_FOREST, Maple_Forest(context));
         context.register(GINKGO_FOREST, Ginkgo_Forest(context));
+        context.register(CHAOTIC_ZONE_SPACE, Chaotic_Zone_Space(context));
     }
     public static void globalOverworldGeneration(GenerationSettings.LookupBackedBuilder builder) {
         DefaultBiomeFeatures.addMineables(builder);
@@ -35,7 +38,7 @@ public class ModBiomes {
     }
     public static Biome Maple_Forest(Registerable<Biome> context) {
         SpawnSettings.Builder spawnBuilder = new SpawnSettings.Builder();
-        spawnBuilder.spawn(SpawnGroup.CREATURE, new SpawnSettings.SpawnEntry(ModEntities.BLUEFERRET, 2, 3, 5));
+//        spawnBuilder.spawn(SpawnGroup.CREATURE, new SpawnSettings.SpawnEntry(ModEntities.BLUEFERRET, 2, 3, 5));
 
 
         DefaultBiomeFeatures.addFarmAnimals(spawnBuilder);
@@ -74,7 +77,7 @@ public class ModBiomes {
     }
     public static Biome Ginkgo_Forest(Registerable<Biome> context) {
         SpawnSettings.Builder spawnBuilder = new SpawnSettings.Builder();
-        spawnBuilder.spawn(SpawnGroup.CREATURE, new SpawnSettings.SpawnEntry(ModEntities.BLUEFERRET, 2, 3, 5));
+//        spawnBuilder.spawn(SpawnGroup.CREATURE, new SpawnSettings.SpawnEntry(ModEntities.BLUEFERRET, 2, 3, 5));
 
 
         DefaultBiomeFeatures.addFarmAnimals(spawnBuilder);
@@ -107,6 +110,29 @@ public class ModBiomes {
                         .grassColor(0xf09200)
                         .foliageColor(0xd203fc)
                         .fogColor(0xd7bfbf)
+                        .moodSound(BiomeMoodSound.CAVE)
+                        .music(MusicType.createIngameMusic(RegistryEntry.of(ModSounds.PIVO_DAVIDA))).build())
+                .build();
+    }
+    public static Biome Chaotic_Zone_Space(Registerable<Biome> context){
+        SpawnSettings.Builder spawnBuilder = new SpawnSettings.Builder();
+        GenerationSettings.LookupBackedBuilder biomeBuilder =
+                new GenerationSettings.LookupBackedBuilder(context.getRegistryLookup(RegistryKeys.PLACED_FEATURE),
+                        context.getRegistryLookup(RegistryKeys.CONFIGURED_CARVER));
+
+        return new Biome.Builder()
+                .precipitation(true)
+                .downfall(0.4f)
+                .temperature(0.7f)
+                .generationSettings(biomeBuilder.build())
+                .spawnSettings(spawnBuilder.build())
+                .effects((new BiomeEffects.Builder())
+                        .waterColor(0x71a4d3)
+                        .waterFogColor(0x71a4d3)
+                        .skyColor(0x00ff7f)
+                        .grassColor(0xf09200)
+                        .foliageColor(0xd203fc)
+                        .fogColor(0x00ff7f)
                         .moodSound(BiomeMoodSound.CAVE)
                         .music(MusicType.createIngameMusic(RegistryEntry.of(ModSounds.PIVO_DAVIDA))).build())
                 .build();
