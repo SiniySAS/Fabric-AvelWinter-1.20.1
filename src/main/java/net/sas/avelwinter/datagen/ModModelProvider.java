@@ -38,6 +38,19 @@ public class ModModelProvider extends FabricModelProvider {
         blockStateModelGenerator.registerNorthDefaultHorizontalRotation(ModBlocks.ZABUTON_RED);
         blockStateModelGenerator.registerNorthDefaultHorizontalRotation(ModBlocks.ZABUTON_GREEN);
         blockStateModelGenerator.registerNorthDefaultHorizontalRotation(ModBlocks.TATAMI);
+        blockStateModelGenerator.registerNorthDefaultHorizontalRotation(ModBlocks.KANBAN_GU_RED);
+        blockStateModelGenerator.registerNorthDefaultHorizontalRotation(ModBlocks.KANBAN_RI_RED);
+        blockStateModelGenerator.registerNorthDefaultHorizontalRotation(ModBlocks.KANBAN_SO_RED);
+        blockStateModelGenerator.registerNorthDefaultHorizontalRotation(ModBlocks.KANBAN_RED);
+        blockStateModelGenerator.registerNorthDefaultHorizontalRotation(ModBlocks.KANBAN_GU_WHITE);
+        blockStateModelGenerator.registerNorthDefaultHorizontalRotation(ModBlocks.KANBAN_WHITE);
+        blockStateModelGenerator.registerNorthDefaultHorizontalRotation(ModBlocks.KANBAN_RI_WHITE);
+        blockStateModelGenerator.registerNorthDefaultHorizontalRotation(ModBlocks.KANBAN_SO_WHITE);
+        blockStateModelGenerator.registerNorthDefaultHorizontalRotation(ModBlocks.SCROLL_STACK);
+        blockStateModelGenerator.registerNorthDefaultHorizontalRotation(ModBlocks.FENCE_SUGI);
+        blockStateModelGenerator.registerNorthDefaultHorizontalRotation(ModBlocks.FENCE_SUGI_CORNER);
+        blockStateModelGenerator.registerNorthDefaultHorizontalRotation(ModBlocks.PODZOR_SUGI);
+
 
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.SUGI_PANEL);
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.CHAOTIC_ZONE_PORTAL_BLOCK);

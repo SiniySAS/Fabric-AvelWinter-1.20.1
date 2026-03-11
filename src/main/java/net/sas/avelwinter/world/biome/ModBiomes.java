@@ -66,7 +66,7 @@ public class ModBiomes {
                 .spawnSettings(spawnBuilder.build())
                 .effects((new BiomeEffects.Builder())
                         .waterColor(0x5CA2BF)
-                        .waterFogColor(0xbf1b26)
+                        .waterFogColor(0x5CA2BF)
                         .skyColor(0xd0d0d0)
                         .grassColor(0x1b1b1c)
                         .foliageColor(0xd203fc)

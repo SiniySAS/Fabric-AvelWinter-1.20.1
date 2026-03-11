@@ -163,6 +163,31 @@ public class ModBlocks {
             new PillarBlock(AbstractBlock.Settings.copy(Blocks.GLASS)));
     public static final Block SUGI_PANEL = registerBlock("sugi_panel",
             new Block(FabricBlockSettings.copyOf(Blocks.OAK_PLANKS)));
+    public static final Block SCROLL_STACK = registerBlock("scroll_stack",
+            new ScrollStackBlock(FabricBlockSettings.create()));
+    public static final Block FENCE_SUGI = registerBlock("fence_sugi",
+            new FenceSugiBlock(FabricBlockSettings.create()));
+    public static final Block FENCE_SUGI_CORNER = registerBlock("fence_sugi_corner",
+            new FenceSugiCornerBlock(FabricBlockSettings.create()));
+    public static final Block PODZOR_SUGI = registerBlock("podzor_sugi",
+            new PodzorSugi(FabricBlockSettings.create()));
+
+    public static final Block KANBAN_RED = registerBlock("kanban_red",
+            new KanbanBlock(FabricBlockSettings.create()));
+    public static final Block KANBAN_WHITE = registerBlock("kanban_white",
+            new KanbanBlock(FabricBlockSettings.create()));
+    public static final Block KANBAN_GU_RED = registerBlock("kanban_gu_red",
+            new KanbanBlock(FabricBlockSettings.create()));
+    public static final Block KANBAN_GU_WHITE = registerBlock("kanban_gu_white",
+            new KanbanBlock(FabricBlockSettings.create()));
+    public static final Block KANBAN_RI_RED = registerBlock("kanban_ri_red",
+            new KanbanBlock(FabricBlockSettings.create()));
+    public static final Block KANBAN_RI_WHITE = registerBlock("kanban_ri_white",
+            new KanbanBlock(FabricBlockSettings.create()));
+    public static final Block KANBAN_SO_RED = registerBlock("kanban_so_red",
+            new KanbanBlock(FabricBlockSettings.create()));
+    public static final Block KANBAN_SO_WHITE = registerBlock("kanban_so_white",
+            new KanbanBlock(FabricBlockSettings.create()));
 
 
     public static final Block WILDHAZEL_LISTVA = registerBlock("wildhazel_listva",

@@ -119,6 +119,21 @@ public class ModItemGroups {
                         entries.add(ModBlocks.TATAMI);
                         entries.add(ModBlocks.SHOJI);
                         entries.add(ModBlocks.SUGI_PANEL);
+                        entries.add(ModBlocks.SCROLL_STACK);
+                        entries.add(ModBlocks.FENCE_SUGI);
+                        entries.add(ModBlocks.FENCE_SUGI_CORNER);
+                        entries.add(ModBlocks.PODZOR_SUGI);
+
+
+                        entries.add(ModBlocks.KANBAN_RED);
+                        entries.add(ModBlocks.KANBAN_GU_RED);
+                        entries.add(ModBlocks.KANBAN_SO_RED);
+                        entries.add(ModBlocks.KANBAN_RI_RED);
+                        entries.add(ModBlocks.KANBAN_WHITE);
+                        entries.add(ModBlocks.KANBAN_GU_WHITE);
+                        entries.add(ModBlocks.KANBAN_RI_WHITE);
+                        entries.add(ModBlocks.KANBAN_SO_WHITE);
+
 
 
                     }).build());
