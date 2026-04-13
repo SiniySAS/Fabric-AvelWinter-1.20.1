@@ -93,6 +93,8 @@ public class ModItemGroups {
                         entries.add(ModBlocks.DESERT_FLOWER_4);
                         entries.add((ModBlocks.MAPLE_COFFEE_TABLE));
                         entries.add(ModBlocks.SAKE_SET);
+                        entries.add(ModBlocks.VANCE_TEA);
+                        entries.add(ModBlocks.CHABUDAI_TEA);
                         entries.add(ModBlocks.NEFRIT_BANNER);
                         entries.add(ModBlocks.BAMBUK_WIND);
                         entries.add(ModBlocks.BOX_VANCE);
@@ -112,6 +114,8 @@ public class ModItemGroups {
                         entries.add(ModBlocks.ANDON);
                         entries.add(ModBlocks.THETIN_RED);
                         entries.add(ModBlocks.THETIN_WHITE);
+                        entries.add(ModBlocks.WALL_CIRCLE_LAMP_AKAI);
+                        entries.add(ModBlocks.WALL_LONG_LAMP_AKAI);
                         entries.add(ModBlocks.CHABUDAI);
                         entries.add(ModBlocks.TEBURU);
                         entries.add(ModBlocks.ZABUTON_RED);
@@ -134,6 +138,13 @@ public class ModItemGroups {
                         entries.add(ModBlocks.KANBAN_RI_WHITE);
                         entries.add(ModBlocks.KANBAN_SO_WHITE);
 
+                        entries.add(ModBlocks.VAZE_LOTOS);
+                        entries.add(ModBlocks.VACE_WHITE_DIKIY_LOTOS);
+                        entries.add(ModBlocks.VACE_RED_DIKIY_LOTOS);
+                        entries.add(ModItems.LITLE_LILY_PAD_ITEM);
+                        entries.add(ModItems.BIG_LILY_PAD_ITEM);
+                        entries.add(ModItems.WATER_LOTUS_WHITE_ITEM);
+                        entries.add(ModItems.WATER_LOTUS_RED_ITEM);
 
 
                     }).build());
@@ -154,6 +165,7 @@ public class ModItemGroups {
                         entries.add(ModItems.CHAOSEMERALD);
                         entries.add(ModBlocks.MINE_PORTAL_BLOCK);
                         entries.add(ModBlocks.CHAOTIC_ZONE_PORTAL_BLOCK);
+                        entries.add(ModBlocks.HAPPY_BLOCK);
                     }).build());
 
 

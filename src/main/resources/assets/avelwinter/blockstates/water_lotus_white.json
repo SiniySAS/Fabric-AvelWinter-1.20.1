@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "avelwinter:block/water_lotus_white"
+      },
+      {
+        "model": "avelwinter:block/water_lotus_white",
+        "y": 90
+      },
+      {
+        "model": "avelwinter:block/water_lotus_white",
+        "y": 180
+      },
+      {
+        "model": "avelwinter:block/water_lotus_white",
+        "y": 270
+      }
+    ]
+  }
+}

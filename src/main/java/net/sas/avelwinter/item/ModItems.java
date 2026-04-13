@@ -5,13 +5,16 @@ import net.fabricmc.fabric.api.item.v1.FabricItemSettings;
 import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroupEntries;
 import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
 import net.fabricmc.fabric.api.object.builder.v1.block.FabricBlockSettings;
+import net.minecraft.block.Blocks;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemGroups;
+import net.minecraft.item.PlaceableOnWaterItem;
 import net.minecraft.item.SpawnEggItem;
 import net.minecraft.registry.Registries;
 import net.minecraft.registry.Registry;
 import net.minecraft.util.Identifier;
 import net.sas.avelwinter.AvelWinter;
+import net.sas.avelwinter.block.ModBlocks;
 import net.sas.avelwinter.entity.ModEntities;
 import net.sas.avelwinter.item.custom.ChaosEmeraldItem;
 
@@ -23,6 +26,15 @@ public class ModItems {
             new Item(new FabricItemSettings()));
     public static final Item CACTUS_LEATHER = registerItem("cactus_leather",
             new Item(new FabricItemSettings()));
+
+    public static final Item BIG_LILY_PAD_ITEM = registerItem("big_lily_pad_item",
+            new PlaceableOnWaterItem(ModBlocks.BIG_LILY_PAD, new Item.Settings()));
+    public static final Item LITLE_LILY_PAD_ITEM = registerItem("litle_lily_pad_item",
+            new PlaceableOnWaterItem(ModBlocks.LITLE_LILY_PAD, new Item.Settings()));
+    public static final Item WATER_LOTUS_WHITE_ITEM = registerItem("water_lotus_white_item",
+            new PlaceableOnWaterItem(ModBlocks.WATER_LOTUS_WHITE, new Item.Settings()));
+    public static final Item WATER_LOTUS_RED_ITEM = registerItem("water_lotus_red_item",
+            new PlaceableOnWaterItem(ModBlocks.WATER_LOTUS_RED, new Item.Settings()));
 
     public static final Item BLUE_FERRET_SPAWN_EGG = registerItem("blue_ferret_spawn_egg",
             new SpawnEggItem(ModEntities.BLUEFERRET,0x008bff, 0xb9dfff, new FabricItemSettings()));

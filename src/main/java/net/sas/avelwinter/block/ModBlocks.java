@@ -147,6 +147,11 @@ public class ModBlocks {
             new ThetinWhite(FabricBlockSettings.create().luminance(state -> 15).sounds(BlockSoundGroup.BAMBOO).nonOpaque()));
     public static final Block THETIN_RED = registerBlock("thetin_red",
             new ThetinWhite(FabricBlockSettings.create().luminance(state -> 15).sounds(BlockSoundGroup.BAMBOO).nonOpaque()));
+    public static final Block WALL_CIRCLE_LAMP_AKAI = registerBlock("wall_circle_lamp_akai",
+            new WallCircleLampAkai(FabricBlockSettings.create().luminance(state -> 15)));
+    public static final Block WALL_LONG_LAMP_AKAI = registerBlock("wall_long_lamp_akai",
+            new WallLongLampAkai(FabricBlockSettings.create().luminance(state -> 15)));
+
     public static final Block CHABUDAI = registerBlock("chabudai",
             new ChabudaiTable(FabricBlockSettings.create()));
     public static final Block ANDON = registerBlock("andon",
@@ -188,6 +193,28 @@ public class ModBlocks {
             new KanbanBlock(FabricBlockSettings.create()));
     public static final Block KANBAN_SO_WHITE = registerBlock("kanban_so_white",
             new KanbanBlock(FabricBlockSettings.create()));
+    public static final Block VANCE_TEA = registerBlock("vance_tea",
+            new VanceTea(FabricBlockSettings.create()));
+    public static final Block CHABUDAI_TEA = registerBlock("chabudai_tea",
+            new ChabudaiTea(FabricBlockSettings.create()));
+    public static final Block VAZE_LOTOS = registerBlock("vaze_lotos",
+            new VaseBigBig(FabricBlockSettings.create()));
+    public static final Block VACE_WHITE_DIKIY_LOTOS = registerBlock("vace_white_dikiy_lotos",
+            new BambukWind(FabricBlockSettings.create()));
+    public static final Block VACE_RED_DIKIY_LOTOS = registerBlock("vace_red_dikiy_lotos",
+            new BambukWind(FabricBlockSettings.create()));
+
+    public static final Block BIG_LILY_PAD = registerBlock("big_lily_pad",
+            new VaceDikiyLotos(AbstractBlock.Settings.copy(Blocks.LILY_PAD)));
+    public static final Block LITLE_LILY_PAD = registerBlock("litle_lily_pad",
+            new VaceDikiyLotos(AbstractBlock.Settings.copy(Blocks.LILY_PAD)));
+    public static final Block WATER_LOTUS_WHITE = registerBlock("water_lotus_white",
+            new VaceDikiyLotos(AbstractBlock.Settings.copy(Blocks.LILY_PAD)));
+    public static final Block WATER_LOTUS_RED = registerBlock("water_lotus_red",
+            new VaceDikiyLotos(AbstractBlock.Settings.copy(Blocks.LILY_PAD)));
+
+    public static final Block HAPPY_BLOCK = registerBlock("happy_block",
+            new HappyBlockClass(FabricBlockSettings.create()));
 
 
     public static final Block WILDHAZEL_LISTVA = registerBlock("wildhazel_listva",

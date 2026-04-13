@@ -82,7 +82,7 @@ public class ChaosEmeraldItem extends Item {
         if(Screen.hasShiftDown()){
             tooltip.add(Text.translatable("tooltip.avelwinter.chaosemerald_shift"));
         } else {
-            tooltip.add(Text.translatable("tooltip.tutorialmod.chaosemerald"));
+            tooltip.add(Text.translatable("tooltip.avelwinter.chaosemerald"));
         }
 
         super.appendTooltip(stack, world, tooltip, context);

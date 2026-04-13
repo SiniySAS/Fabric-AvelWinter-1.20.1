@@ -113,7 +113,19 @@
   "block.avelwinter.fence_sugi": "Забор из Суги",
   "block.avelwinter.podzor_sugi": "Подвисной забор из Суги",
   "block.avelwinter.fence_sugi_corner": "Угловой забор из Суги",
+  "block.avelwinter.wall_long_lamp_akai": "Длиный настенный фонарь из Суги",
+  "block.avelwinter.wall_circle_lamp_akai": "Круглый настенный фонарь из Суги",
+  "block.avelwinter.chabudai_tea": "Столик Чабудай с чайником",
+  "block.avelwinter.vance_tea": "Чайник Вансэ",
+  "block.avelwinter.happy_block": "Кото-блок",
+  "block.avelwinter.big_lily_pad": "Большая кувшинка",
+  "block.avelwinter.litle_lily_pad": "Маленькая кувшинка",
+  "block.avelwinter.water_lotus_white": "Белый водный лотос",
+  "block.avelwinter.water_lotus_red": "Красный водный лотос",
+  "block.avelwinter.vace_white_dikiy_lotos": "Белый дикий лотос",
+  "block.avelwinter.vace_red_dikiy_lotos": "Белый дикий лотос",
 
+  "tooltip.avelwinter.happy_block.tooltip": "Возомжно тут будет функционал. За рыбку...",
   "tooltip.avelwinter.kanban.tooltip": "Язык Ван Сэ. Что же тут написано?",
   "tooltip.avelwinter.zabuton.tooltip": "Рай для варикоза",
   "tooltip.avelwinter.teburu.tooltip": "Старший браток  Чабуди-да-будая",
@@ -121,7 +133,7 @@
   "tooltip.avelwinter.chabudai.tooltip": "Чабуди-да-будай ",
   "tooltip.avelwinter.thetin_white.tooltip": "Не “Дядин”. Не теряйте его, а то он обиженный вернется сам… ",
   "tooltip.avelwinter.chaosemerald_shift": "Бореалесы сасааааааааать",
-  "tooltip.tutorialmod.chaosemerald": "Нажмите §eSHIFT§r чтобы увидеть секрет",
+  "tooltip.avelwinter.chaosemerald": "Нажмите §eSHIFT§r чтобы увидеть секрет",
 
 
   "itemgroup.wood": "Aфериум: Деревья",
