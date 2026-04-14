@@ -151,6 +151,10 @@ public class ModBlocks {
             new WallCircleLampAkai(FabricBlockSettings.create().luminance(state -> 15)));
     public static final Block WALL_LONG_LAMP_AKAI = registerBlock("wall_long_lamp_akai",
             new WallLongLampAkai(FabricBlockSettings.create().luminance(state -> 15)));
+    public static final Block TORY_LANTER = registerBlock("tory_lanter",
+            new ToryLanter(FabricBlockSettings.create().luminance(state->15)));
+    public static final Block LUSHI_TORY_LANTER = registerBlock("lushi_tory_lanter",
+            new ToryLanter(FabricBlockSettings.create().luminance(state->15)));
 
     public static final Block CHABUDAI = registerBlock("chabudai",
             new ChabudaiTable(FabricBlockSettings.create()));
@@ -203,7 +207,6 @@ public class ModBlocks {
             new BambukWind(FabricBlockSettings.create()));
     public static final Block VACE_RED_DIKIY_LOTOS = registerBlock("vace_red_dikiy_lotos",
             new BambukWind(FabricBlockSettings.create()));
-
     public static final Block BIG_LILY_PAD = registerBlock("big_lily_pad",
             new VaceDikiyLotos(AbstractBlock.Settings.copy(Blocks.LILY_PAD)));
     public static final Block LITLE_LILY_PAD = registerBlock("litle_lily_pad",

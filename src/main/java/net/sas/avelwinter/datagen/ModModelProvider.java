@@ -57,6 +57,8 @@ public class ModModelProvider extends FabricModelProvider {
         blockStateModelGenerator.registerNorthDefaultHorizontalRotation(ModBlocks.VAZE_LOTOS);
         blockStateModelGenerator.registerNorthDefaultHorizontalRotation(ModBlocks.VACE_WHITE_DIKIY_LOTOS);
         blockStateModelGenerator.registerNorthDefaultHorizontalRotation(ModBlocks.VACE_RED_DIKIY_LOTOS);
+        blockStateModelGenerator.registerNorthDefaultHorizontalRotation(ModBlocks.LUSHI_TORY_LANTER);
+        blockStateModelGenerator.registerNorthDefaultHorizontalRotation(ModBlocks.TORY_LANTER);
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.HAPPY_BLOCK);
 
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.SUGI_PANEL);

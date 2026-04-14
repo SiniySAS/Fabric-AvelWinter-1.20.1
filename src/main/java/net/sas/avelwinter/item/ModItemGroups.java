@@ -112,6 +112,8 @@ public class ModItemGroups {
                         entries.add(ModBlocks.GRASS_BLOCK_BOT_GINKGOBIOM);
 
                         entries.add(ModBlocks.ANDON);
+                        entries.add(ModBlocks.LUSHI_TORY_LANTER);
+                        entries.add(ModBlocks.TORY_LANTER);
                         entries.add(ModBlocks.THETIN_RED);
                         entries.add(ModBlocks.THETIN_WHITE);
                         entries.add(ModBlocks.WALL_CIRCLE_LAMP_AKAI);
